@@ -111,6 +111,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a crash when looking up the water color of an unregistered biome.
 
+### Oceanic Expanse
+
+- Fixes an error on dedicated servers when using Bleak Mulch.
+
 ### Planar Artifice
 
 - Fixes smelteries deleting their items when broken.
