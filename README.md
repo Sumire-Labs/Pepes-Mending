@@ -9,6 +9,7 @@ Patches for a mod only apply when that mod is installed. Install Pepe's Mending 
 | Mod | Fix |
 | --- | --- |
 | Ars Magica 2 | Burnout never went down at magic level 0, so a full burnout bar drained hunger forever. |
+| SlashBlade | The durability gauge always looked full on the hotbar when Gnetum is installed. |
 
 ## Dependencies
 

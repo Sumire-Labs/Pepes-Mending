@@ -9,7 +9,9 @@
   "mixins": [
     "arsmagica2.EntityExtensionMixin"
   ],
-  "client": [],
+  "client": [
+    "slashblade.BladeSpecialRenderMixin"
+  ],
   "server": [],
   "injectors": {
     "defaultRequire": 1

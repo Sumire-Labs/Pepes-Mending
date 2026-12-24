@@ -34,6 +34,7 @@ dependencies {
 
     // Patched mods, and mods those patches call. Only needed to compile: patches for a missing mod are never applied.
     listOf(
-        "ars-magica-2-rekindled-1430906:9135086" // 1.6.6
+        "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
+        "slashblade-241596:3039993" // r33
     ).forEach { add("compileOnly", modUtils.deobfuscate("curse.maven:$it")) }
 }
