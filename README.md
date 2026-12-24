@@ -16,6 +16,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes the Chest of Drawers deleting its items when broken.
 
+### Blood Magic
+
+- Fixes a crash when shift-clicking in the window of an item routing node with a full inventory.
+
 ### BogoSorter
 
 - Fixes the hotbar auto-refill duplicating SlashBlade's blades and deleting spare ones.

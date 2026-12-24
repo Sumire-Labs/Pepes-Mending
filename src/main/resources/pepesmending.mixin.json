@@ -11,6 +11,7 @@
     "agricraft.AgriTextureAccessor",
     "arsmagica2.EntityExtensionMixin",
     "betternether.BlockInventoryUniversalMixin",
+    "bloodmagic.ContainerItemRoutingNodeMixin",
     "bogosorter.RefillHandlerMixin",
     "botanicadds.IngredientAnythingMixin",
     "buildcraft.ScriptableRegistryMixin",
