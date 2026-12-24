@@ -14,6 +14,7 @@ Patches for a mod only apply when that mod is installed. Install Pepe's Mending 
 | JourneyMap | Mapping blocks with CodeChickenLib models, such as Thermal Expansion machines, filled the log with errors. |
 | MekanismCEu AE Upgrade | Only the owner could change recipe settings. Now anyone the machine's security mode lets in can. |
 | SlashBlade | The durability gauge always looked full on the hotbar when Gnetum is installed. |
+| Techguns | The client crashed when a chunk with a turret, dungeon scanner, dungeon generator or armor bench was sent again, for example after a respawn. |
 | Wandering Traders Backport | A trader that could not reach its target searched for a path every tick and slowed the server down. It now waits 2 seconds between searches. |
 
 ## Dependencies

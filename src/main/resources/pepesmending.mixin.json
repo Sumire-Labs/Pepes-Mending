@@ -11,6 +11,7 @@
     "botanicadds.IngredientAnythingMixin",
     "expandedevents.ContainerEnchantmentMixin",
     "mekceuaeupgrade.AERecipeProfileManagerMixin",
+    "techguns.BasicInventoryTileEntMixin",
     "traders.EntityAITraderWanderMixin"
   ],
   "client": [
