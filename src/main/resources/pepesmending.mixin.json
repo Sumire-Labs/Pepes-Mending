@@ -7,7 +7,8 @@
   "refmap": "@{MIXIN_REFMAP}",
   "target": "@env(DEFAULT)",
   "mixins": [
-    "arsmagica2.EntityExtensionMixin"
+    "arsmagica2.EntityExtensionMixin",
+    "mekceuaeupgrade.AERecipeProfileManagerMixin"
   ],
   "client": [
     "slashblade.BladeSpecialRenderMixin"
