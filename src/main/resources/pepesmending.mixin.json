@@ -17,6 +17,8 @@
     "traders.EntityAITraderWanderMixin"
   ],
   "client": [
+    "dynaores.ClientProxyMixin",
+    "dynaores.OreModelLoaderMixin",
     "journeymap.ForgeClientHooksMixin",
     "oceanapi.OceanAPIConfigMixin",
     "slashblade.BladeSpecialRenderMixin"

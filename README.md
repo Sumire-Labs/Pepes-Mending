@@ -11,6 +11,7 @@ Patches for a mod only apply when that mod is installed. Install Pepe's Mending 
 | AgriCraft | The seeds and crops of Ars Magica 2's plants had no texture. |
 | Ars Magica 2 | Burnout never went down at magic level 0, so a full burnout bar drained hunger forever. |
 | Botanic Additions | The mana tesseract recipe froze JEI/HEI, because one ingredient listed every item in the game. It now shows a few examples and still accepts any item. |
+| Dynamic Raw Ores | Startup loaded every texture and model a second time, which takes about 20 seconds in a large pack. The first start, and the first one after a mod adds a new late ore, still do this. |
 | Expanded Events | On Cleanroom, enchanting asked for 32767 lapis and did nothing. |
 | JourneyMap | Mapping blocks with CodeChickenLib models, such as Thermal Expansion machines, filled the log with errors. |
 | MekanismCEu AE Upgrade | Only the owner could change recipe settings. Now anyone the machine's security mode lets in can. |
