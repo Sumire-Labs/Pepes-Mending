@@ -51,6 +51,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Mekanism CE Unofficial
 
 - Speeds up how QIO Processing converts the crafting recipes at startup, making every launch faster.
+- Fixes machines duplicating the items they eject.
 
 ### MekanismCEu AE Upgrade
 
