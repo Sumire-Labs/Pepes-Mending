@@ -28,7 +28,8 @@
     "planarartifice.BlockSmelterPAMixin",
     "techguns.BasicInventoryTileEntMixin",
     "traders.EntityAITraderWanderMixin",
-    "valkyrienskies.ValkyrienSkiesControlMixin"
+    "valkyrienskies.ValkyrienSkiesControlMixin",
+    "valkyrienskies.VSWorldPhysicsLoopMixin"
   ],
   "client": [
     "buildcraft.ClientProxyMixin",
