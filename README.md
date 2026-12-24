@@ -12,6 +12,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes burnout never recovering after touching liquid essence at magic level 0, which kept draining hunger.
 
+### BogoSorter
+
+- Fixes the hotbar auto-refill duplicating SlashBlade's blades and deleting spare ones.
+
 ### Botanic Additions
 
 - Fixes JEI/HEI freezing when opening the Mana Tesseract recipe.

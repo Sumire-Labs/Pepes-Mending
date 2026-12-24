@@ -40,6 +40,7 @@ dependencies {
         "codechicken-lib-cre-1328922:9293424", // 3.3.10
         "dynamic-raw-ores-1056043:8802950", // 1.0.5a
         "expanded-events-1396395:10252153", // 1.3.5
+        "inventory-bogosorter-632327:8231600", // 1.6.4
         "journeymap-32274:10140765", // 6.0.12
         "mekanism-ce-unofficial-840735:9339590", // 10.0.5.222
         "mekanismceu-ae-upgrade-1606943:9130826", // 1.5.0
