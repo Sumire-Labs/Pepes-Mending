@@ -3,6 +3,8 @@ package com.sumirelabs.pepesmending.mixin;
 import java.util.List;
 import java.util.Set;
 
+import com.sumirelabs.pepesmending.cleanroom.ClassLoading;
+
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
@@ -17,6 +19,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
     @Override
     public void onLoad(String mixinPackage) {
         this.mixinPackage = mixinPackage;
+        ClassLoading.speedUp(); // This is the earliest code of the mod.
     }
 
     @Override
