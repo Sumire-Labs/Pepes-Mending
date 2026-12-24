@@ -10,6 +10,7 @@ Patches for a mod only apply when that mod is installed. Install Pepe's Mending 
 | --- | --- |
 | Ars Magica 2 | Burnout never went down at magic level 0, so a full burnout bar drained hunger forever. |
 | Botanic Additions | The mana tesseract recipe froze JEI/HEI, because one ingredient listed every item in the game. It now shows a few examples and still accepts any item. |
+| JourneyMap | Mapping blocks with CodeChickenLib models, such as Thermal Expansion machines, filled the log with errors. |
 | MekanismCEu AE Upgrade | Only the owner could change recipe settings. Now anyone the machine's security mode lets in can. |
 | SlashBlade | The durability gauge always looked full on the hotbar when Gnetum is installed. |
 

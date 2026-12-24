@@ -7,21 +7,34 @@ import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
-/** Extension point for conditional Mixins; avoid initializing game classes here. */
+import zone.rong.mixinbooter.service.ModDiscoverer;
+
+/** Decides which patches apply. Avoid initializing game classes here. */
 public class ModMixinConfigPlugin implements IMixinConfigPlugin {
 
+    private String mixinPackage;
+
     @Override
-    public void onLoad(String mixinPackage) {}
+    public void onLoad(String mixinPackage) {
+        this.mixinPackage = mixinPackage;
+    }
 
     @Override
     public String getRefMapperConfig() {
         return null;
     }
 
+    /**
+     * A patch whose target mod is missing never gets here, because its target class never loads. Only patches for two
+     * mods at once are listed.
+     */
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
-        // Optional-Mod checks: zone.rong.mixinbooter.service.ModDiscoverer.isModPresent(modId).
-        return true;
+        String patch = mixinClassName.substring(mixinPackage.length() + 1);
+        return switch (patch) {
+            case "journeymap.ForgeClientHooksMixin" -> ModDiscoverer.isModPresent("codechickenlib");
+            default -> true;
+        };
     }
 
     @Override

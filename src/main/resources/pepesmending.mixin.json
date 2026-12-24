@@ -12,6 +12,7 @@
     "mekceuaeupgrade.AERecipeProfileManagerMixin"
   ],
   "client": [
+    "journeymap.ForgeClientHooksMixin",
     "slashblade.BladeSpecialRenderMixin"
   ],
   "server": [],
