@@ -17,6 +17,7 @@
     "botania.ItemBaubleMixin",
     "botanicadds.IngredientAnythingMixin",
     "buildcraft.ScriptableRegistryMixin",
+    "cyclic.ItemPistonWandMixin",
     "expandedevents.ContainerEnchantmentMixin",
     "forge.CraftingHelperMixin",
     "loliasm.ItemStackMixin",

@@ -42,6 +42,7 @@ dependencies {
         "botanic-additions-310637:2939405", // 12.2.6
         "buildcraft-lib-311410:6376382", // 8.0.0, the full jar has a duplicate entry that RFG cannot read
         "codechicken-lib-cre-1328922:9293424", // 3.3.10
+        "cyclic-239286:4075832", // 1.20.14
         "dynamic-raw-ores-1056043:8802950", // 1.0.5a
         "expanded-events-1396395:10252153", // 1.3.5
         "had-enough-items-557549:10161990", // 4.39.0

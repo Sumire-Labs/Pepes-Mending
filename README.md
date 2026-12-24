@@ -41,6 +41,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Speeds up loading classes, making every launch faster. Cleanroom looked for each class in one mod after another and searched all of them for obfuscated names, which mods never contain.
 
+### Cyclic
+
+- Fixes the Piston Scepter filling the server's log with errors.
+
 ### Dynamic Raw Ores
 
 - Keeps textures and models from being loaded twice at startup, making every launch after the first one faster.
