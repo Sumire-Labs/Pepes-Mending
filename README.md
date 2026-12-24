@@ -72,6 +72,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes errors when completing commands of CoFH Core, CodeChickenLib, Galacticraft, MalisisCore and Mystcraft with Tab.
 - Fixes the server freezing with Valkyrien Skies when the position of an entity is broken.
 
+### More Planets
+
+- Fixes a server crash when a beacon shines through tinted glass or Glowing Hardened Ice.
+
 ### Mystcraft
 
 - Speeds up drawing the symbol pages at startup, making every launch faster.

@@ -22,6 +22,7 @@
     "mekceuqio.QIOWorkbenchDeclarationsMixin",
     "minecraft.BlockPosMixin",
     "minecraft.CommandHandlerMixin",
+    "moreplanets.BeaconColorMixin",
     "planarartifice.BlockSmelterPAMixin",
     "techguns.BasicInventoryTileEntMixin",
     "traders.EntityAITraderWanderMixin"
