@@ -17,7 +17,12 @@ import mods.flammpfeil.slashblade.client.model.BladeSpecialRender;
 @Mixin(value = BladeSpecialRender.class, remap = false)
 public abstract class BladeSpecialRenderMixin {
 
-    /** The method restores all GL attributes at the end, so the {@code GlStateManager} cache stays correct. */
+    /**
+     * The method restores all GL attributes at the end, so the {@code GlStateManager} cache stays correct.
+     * <p>
+     * The alpha factors passed in are ignored on purpose. SlashBlade asks for {@code GL_ONE, GL_ZERO}, which would
+     * overwrite the alpha of Gnetum's cached HUD. Gnetum swaps them for the ones used here, but this call bypasses it.
+     */
     @Redirect(
         method = "render()Z",
         at = @At(
