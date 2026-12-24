@@ -48,6 +48,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes log spam when mapping blocks that use CodeChickenLib models, such as Thermal Expansion machines.
 
+### LoliASM
+
+- Fixes sudden disconnects when several players see the same item, such as a spell of Ars Magica 2. They happened with `delayItemStackCapabilityInit`, which is on by default.
+
 ### Mekanism CE Unofficial
 
 - Speeds up how QIO Processing converts the crafting recipes at startup, making every launch faster.

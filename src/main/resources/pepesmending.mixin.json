@@ -15,6 +15,7 @@
     "buildcraft.ScriptableRegistryMixin",
     "expandedevents.ContainerEnchantmentMixin",
     "forge.CraftingHelperMixin",
+    "loliasm.ItemStackMixin",
     "mekanism.TileEntityContainerBlockMixin",
     "mekceuaeupgrade.AERecipeProfileManagerMixin",
     "mekceuqio.QIOWorkbenchDeclarationsMixin",
