@@ -55,6 +55,7 @@ dependencies {
         "mystcraft-224599:2958490", // 0.13.7.06
         "ocean-api-1553824:8521103", // 1.0.1
         "planar-artifice-reflected-1549278:9729987", // 2.0.6
+        "railcraft-51195:3853491", // 12.1.0-beta-8
         "rftools-224641:2861573", // 7.73
         "slashblade-241596:3039993", // r33
         "techguns-ce-1417575:8818505", // 2.2.0.1

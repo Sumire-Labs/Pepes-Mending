@@ -98,6 +98,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes smelteries deleting their items when broken.
 
+### Railcraft
+
+- Fixes a crash when right-clicking the Redstone Flux Loader or Unloader.
+
 ### RFTools
 
 - Fixes a crash when moving the Modifier or Filter Module with the number keys while its window is open.
