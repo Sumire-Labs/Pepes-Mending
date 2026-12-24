@@ -25,13 +25,14 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
     }
 
     /**
-     * A patch whose target mod is missing never gets here, because its target class never loads. Only patches for two
-     * mods at once are listed.
+     * A patch whose target mod is missing never gets here, because its target class never loads. Only patches for
+     * Minecraft classes or for two mods at once are listed.
      */
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
         String patch = mixinClassName.substring(mixinPackage.length() + 1);
         return switch (patch) {
+            case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
             case "journeymap.ForgeClientHooksMixin" -> ModDiscoverer.isModPresent("codechickenlib");
             default -> true;
         };

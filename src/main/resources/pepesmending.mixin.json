@@ -9,6 +9,7 @@
   "mixins": [
     "arsmagica2.EntityExtensionMixin",
     "botanicadds.IngredientAnythingMixin",
+    "expandedevents.ContainerEnchantmentMixin",
     "mekceuaeupgrade.AERecipeProfileManagerMixin"
   ],
   "client": [

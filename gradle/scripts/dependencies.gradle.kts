@@ -37,6 +37,7 @@ dependencies {
         "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
         "botanic-additions-310637:2939405", // 12.2.6
         "codechicken-lib-cre-1328922:9293424", // 3.3.10
+        "expanded-events-1396395:10252153", // 1.3.5
         "journeymap-32274:10140765", // 6.0.12
         "mekanism-ce-unofficial-840735:9339590", // 10.0.5.222
         "mekanismceu-ae-upgrade-1606943:9130826", // 1.5.0
