@@ -23,6 +23,7 @@
     "buildcraft.GuideManagerMixin",
     "dynaores.ClientProxyMixin",
     "dynaores.OreModelLoaderMixin",
+    "hei.ConfigMixin",
     "journeymap.ForgeClientHooksMixin",
     "oceanapi.OceanAPIConfigMixin",
     "slashblade.BladeSpecialRenderMixin"
