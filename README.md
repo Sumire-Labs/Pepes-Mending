@@ -35,4 +35,4 @@ Run Gradle with Java 25. The jar goes to `build/libs`.
 
 ## License
 
-[MIT License](LICENSE)
+[LGPL-3.0](LICENSE)
