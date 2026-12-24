@@ -10,6 +10,7 @@
     "agricraft.AgriPlantsMixin",
     "agricraft.AgriTextureAccessor",
     "arsmagica2.EntityExtensionMixin",
+    "betternether.BlockInventoryUniversalMixin",
     "bogosorter.RefillHandlerMixin",
     "botanicadds.IngredientAnythingMixin",
     "buildcraft.ScriptableRegistryMixin",
