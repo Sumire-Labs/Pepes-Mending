@@ -36,6 +36,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes log spam when mapping blocks that use CodeChickenLib models, such as Thermal Expansion machines.
 
+### Mekanism CE Unofficial
+
+- Speeds up how QIO Processing converts the crafting recipes at startup, making every launch faster.
+
 ### MekanismCEu AE Upgrade
 
 - Fixes only the owner being able to change a machine's recipe settings, regardless of its security mode.
