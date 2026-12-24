@@ -9,7 +9,7 @@
   "mixins": [
     "arsmagica2.EntityExtensionMixin"
   ],
-  "client": ["MinecraftMixin"],
+  "client": [],
   "server": [],
   "injectors": {
     "defaultRequire": 1
