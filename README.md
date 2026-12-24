@@ -57,6 +57,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes sudden disconnects when several players see the same item, such as a spell of Ars Magica 2. They happened with `delayItemStackCapabilityInit`, which is on by default.
 
+### MalisisDoors
+
+- Fixes a crash when right-clicking a broken force field.
+
 ### Mekanism CE Unofficial
 
 - Speeds up how QIO Processing converts the crafting recipes at startup, making every launch faster.

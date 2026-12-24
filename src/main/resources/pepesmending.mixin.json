@@ -17,6 +17,7 @@
     "expandedevents.ContainerEnchantmentMixin",
     "forge.CraftingHelperMixin",
     "loliasm.ItemStackMixin",
+    "malisisdoors.ForcefieldMixin",
     "mekanism.TileEntityContainerBlockMixin",
     "mekceuaeupgrade.AERecipeProfileManagerMixin",
     "mekceuqio.QIOWorkbenchDeclarationsMixin",

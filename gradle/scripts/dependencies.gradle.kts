@@ -45,6 +45,8 @@ dependencies {
         "had-enough-items-557549:10161990", // 4.39.0
         "inventory-bogosorter-632327:8231600", // 1.6.4
         "journeymap-32274:10140765", // 6.0.12
+        "malisiscore-223896:2680892", // 6.5.1
+        "malisisdoors-223891:2526674", // 7.3.0
         "mekanism-ce-unofficial-840735:9339590", // 10.0.5.222
         "mekanismceu-ae-upgrade-1606943:9130826", // 1.5.0
         "more-planets-gc-addon-261990:7163195", // 2.4.1
