@@ -37,6 +37,7 @@ dependencies {
         "agricraft-refitted-1459246:8174029", // 2.18.0
         "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
         "botanic-additions-310637:2939405", // 12.2.6
+        "buildcraft-lib-311410:6376382", // 8.0.0, the full jar has a duplicate entry that RFG cannot read
         "codechicken-lib-cre-1328922:9293424", // 3.3.10
         "dynamic-raw-ores-1056043:8802950", // 1.0.5a
         "expanded-events-1396395:10252153", // 1.3.5

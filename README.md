@@ -20,6 +20,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes JEI/HEI freezing when opening the Mana Tesseract recipe.
 
+### BuildCraft
+
+- Loads the pages of the guide book when it is first opened instead of at startup, making every launch faster.
+
 ### Dynamic Raw Ores
 
 - Keeps textures and models from being loaded twice at startup, making every launch after the first one faster.

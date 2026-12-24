@@ -18,6 +18,8 @@
     "traders.EntityAITraderWanderMixin"
   ],
   "client": [
+    "buildcraft.ClientProxyMixin",
+    "buildcraft.GuideManagerMixin",
     "dynaores.ClientProxyMixin",
     "dynaores.OreModelLoaderMixin",
     "journeymap.ForgeClientHooksMixin",
