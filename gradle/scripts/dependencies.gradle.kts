@@ -31,4 +31,9 @@ dependencies {
     // Same, and on the compile classpath too: add("devOnlyNonPublishable", modUtils.deobfuscate("curse.maven:..."))
     // Shaded library (enable_shadow=true): add("shade", "group:artifact:version")
     // Relocation rules go in extra.gradle.kts.
+
+    // Patched mods, and mods those patches call. Only needed to compile: patches for a missing mod are never applied.
+    listOf(
+        "ars-magica-2-rekindled-1430906:9135086" // 1.6.6
+    ).forEach { add("compileOnly", modUtils.deobfuscate("curse.maven:$it")) }
 }

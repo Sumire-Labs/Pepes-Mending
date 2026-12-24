@@ -2,7 +2,13 @@
 
 Patches for various mods and for Minecraft 1.12.2 itself.
 
-Patches for a mod only apply when that mod is installed.
+Patches for a mod only apply when that mod is installed. Install Pepe's Mending on both the client and the server.
+
+## Patches
+
+| Mod | Fix |
+| --- | --- |
+| Ars Magica 2 | Burnout never went down at magic level 0, so a full burnout bar drained hunger forever. |
 
 ## Dependencies
 
