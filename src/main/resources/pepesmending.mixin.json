@@ -20,6 +20,7 @@
     "cofhcore.ContainerCoreMixin",
     "cyclic.ItemPistonWandMixin",
     "expandedevents.ContainerEnchantmentMixin",
+    "extrautils2.BlockCreativeHarvestMixin",
     "forge.CraftingHelperMixin",
     "loliasm.ItemStackMixin",
     "malisisdoors.ForcefieldMixin",

@@ -46,6 +46,7 @@ dependencies {
         "cyclic-239286:4075832", // 1.20.14
         "dynamic-raw-ores-1056043:8802950", // 1.0.5a
         "expanded-events-1396395:10252153", // 1.3.5
+        "extra-utilities-225561:2678374", // 1.9.9
         "had-enough-items-557549:10161990", // 4.39.0
         "inventory-bogosorter-632327:8231600", // 1.6.4
         "journeymap-32274:10140765", // 6.0.12

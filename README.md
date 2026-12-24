@@ -57,6 +57,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes enchanting on Cleanroom, which asked for 32767 lapis lazuli and didn't work.
 
+### Extra Utilities 2
+
+- Fixes an error when breaking a Creative Harvest block that doesn't imitate another block.
+
 ### Forge
 
 - Keeps mod files open while the game loads. Forge, BuildCraft and other mods opened every one of them again for each search, so every launch is faster now.
