@@ -39,6 +39,8 @@
     "dynaores.OreModelLoaderMixin",
     "hei.ConfigMixin",
     "journeymap.ForgeClientHooksMixin",
+    "journeymap.LayeredScreenAccessor",
+    "journeymap.MinecraftMixin",
     "minecraft.TextureMapMixin",
     "mystcraft.PageBuilderMixin",
     "mystcraft.PageSpriteMixin",
