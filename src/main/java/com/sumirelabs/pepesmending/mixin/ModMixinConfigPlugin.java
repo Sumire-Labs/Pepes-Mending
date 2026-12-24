@@ -9,6 +9,8 @@ import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
+import com.sumirelabs.pepesmending.valkyrienskies.ControlKeys;
+
 import zone.rong.mixinbooter.service.ModDiscoverer;
 
 /** Decides which patches apply. Avoid initializing game classes here. */
@@ -56,7 +58,9 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
     }
 
     @Override
-    public void preApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {}
+    public void preApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
+        if (mixinClassName.endsWith(".valkyrienskies.ShipControlsServerMixin")) ControlKeys.remove(targetClass);
+    }
 
     @Override
     public void postApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {}

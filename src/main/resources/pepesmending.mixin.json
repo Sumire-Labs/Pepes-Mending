@@ -52,7 +52,8 @@
     "minecraft.EnumDyeColorServerMixin",
     "minecraft.ItemRecordServerMixin",
     "minecraft.PlayerCapabilitiesServerMixin",
-    "minecraft.WorldServerMixin"
+    "minecraft.WorldServerMixin",
+    "valkyrienskies.ShipControlsServerMixin"
   ],
   "injectors": {
     "defaultRequire": 1

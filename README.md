@@ -99,6 +99,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Valkyrien Skies (Rifted Valkyrium)
 
+- Fixes the Ship Helm, Speed Telegraph and Lift Lever, which didn't work and couldn't be broken on dedicated servers.
 - Fixes players being disconnected when they use the controls or a wire on a dedicated server. The server and all players need this mod for that.
 
 ### VintageFix
