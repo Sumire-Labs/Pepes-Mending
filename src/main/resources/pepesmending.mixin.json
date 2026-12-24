@@ -32,6 +32,7 @@
     "moreplanets.BlockCreepMixin",
     "planarartifice.BlockSmelterPAMixin",
     "railcraft.RailcraftContainerMixin",
+    "randomthings.TileEntityGlobalChatDetectorMixin",
     "rftools.HeldModuleContainerMixin",
     "techguns.BasicInventoryTileEntMixin",
     "tofucraft.ContainerSaltFurnaceMixin",

@@ -107,6 +107,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes smelteries deleting their items when broken.
 
+### Quantum Things
+
+- Fixes chat messages getting lost because of a Global Chat Detector.
+
 ### Railcraft
 
 - Fixes a crash when right-clicking the Redstone Flux Loader or Unloader.
