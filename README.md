@@ -32,6 +32,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes enchanting on Cleanroom, which asked for 32767 lapis lazuli and didn't work.
 
+### Forge
+
+- Keeps mod files open while the game loads. Forge, BuildCraft and other mods opened every one of them again for each search, so every launch is faster now.
+
 ### Had Enough Items
 
 - Always starts HEI in the background, so the main menu shows sooner. HEI has an option for this, but it is off by default.
