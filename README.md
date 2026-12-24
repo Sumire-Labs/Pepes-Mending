@@ -25,6 +25,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes the hotbar auto-refill duplicating SlashBlade's blades and deleting spare ones.
 
+### Botania
+
+- Fixes the sashes and some rings, pendants and amulets, which couldn't be put on with a right-click on dedicated servers.
+
 ### Botanic Additions
 
 - Fixes JEI/HEI freezing when opening the Mana Tesseract recipe.
