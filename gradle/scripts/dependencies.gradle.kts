@@ -46,6 +46,7 @@ dependencies {
         "journeymap-32274:10140765", // 6.0.12
         "mekanism-ce-unofficial-840735:9339590", // 10.0.5.222
         "mekanismceu-ae-upgrade-1606943:9130826", // 1.5.0
+        "mystcraft-224599:2958490", // 0.13.7.06
         "ocean-api-1553824:8521103", // 1.0.1
         "slashblade-241596:3039993", // r33
         "techguns-ce-1417575:8818505", // 2.2.0.1

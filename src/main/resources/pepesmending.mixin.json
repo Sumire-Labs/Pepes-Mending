@@ -28,6 +28,8 @@
     "hei.ConfigMixin",
     "journeymap.ForgeClientHooksMixin",
     "minecraft.TextureMapMixin",
+    "mystcraft.PageBuilderMixin",
+    "mystcraft.PageSpriteMixin",
     "oceanapi.OceanAPIConfigMixin",
     "slashblade.BladeSpecialRenderMixin",
     "vintagefix.SimpleTextureMixin"
