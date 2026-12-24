@@ -8,6 +8,7 @@
   "target": "@env(DEFAULT)",
   "mixins": [
     "arsmagica2.EntityExtensionMixin",
+    "botanicadds.IngredientAnythingMixin",
     "mekceuaeupgrade.AERecipeProfileManagerMixin"
   ],
   "client": [

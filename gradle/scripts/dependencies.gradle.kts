@@ -35,6 +35,7 @@ dependencies {
     // Patched mods, and mods those patches call. Only needed to compile: patches for a missing mod are never applied.
     listOf(
         "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
+        "botanic-additions-310637:2939405", // 12.2.6
         "mekanism-ce-unofficial-840735:9339590", // 10.0.5.222
         "mekanismceu-ae-upgrade-1606943:9130826", // 1.5.0
         "slashblade-241596:3039993" // r33
