@@ -11,6 +11,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Ars Magica 2
 
 - Fixes burnout never recovering after touching liquid essence at magic level 0, which kept draining hunger.
+- Fixes the Bound Bow, which couldn't shoot.
 
 ### BetterNether
 

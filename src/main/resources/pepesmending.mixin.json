@@ -9,6 +9,7 @@
   "mixins": [
     "agricraft.AgriPlantsMixin",
     "agricraft.AgriTextureAccessor",
+    "arsmagica2.EntityBoundArrowMixin",
     "arsmagica2.EntityExtensionMixin",
     "betternether.BlockInventoryUniversalMixin",
     "bloodmagic.ContainerItemRoutingNodeMixin",
