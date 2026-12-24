@@ -20,6 +20,7 @@
     "mekanism.TileEntityContainerBlockMixin",
     "mekceuaeupgrade.AERecipeProfileManagerMixin",
     "mekceuqio.QIOWorkbenchDeclarationsMixin",
+    "planarartifice.BlockSmelterPAMixin",
     "techguns.BasicInventoryTileEntMixin",
     "traders.EntityAITraderWanderMixin"
   ],

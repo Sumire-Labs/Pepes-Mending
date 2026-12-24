@@ -77,6 +77,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a crash when looking up the water color of an unregistered biome.
 
+### Planar Artifice
+
+- Fixes smelteries deleting their items when broken.
+
 ### SlashBlade
 
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.
