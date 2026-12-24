@@ -27,6 +27,7 @@
     "dynaores.OreModelLoaderMixin",
     "hei.ConfigMixin",
     "journeymap.ForgeClientHooksMixin",
+    "minecraft.TextureMapMixin",
     "oceanapi.OceanAPIConfigMixin",
     "slashblade.BladeSpecialRenderMixin",
     "vintagefix.SimpleTextureMixin"

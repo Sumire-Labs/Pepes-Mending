@@ -35,6 +35,9 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
             case "bogosorter.RefillHandlerMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
             case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
             case "journeymap.ForgeClientHooksMixin" -> ModDiscoverer.isModPresent("codechickenlib");
+            // OptiFine brings its own TextureMap.
+            case "minecraft.TextureMapMixin" -> getClass().getClassLoader()
+                .getResource("optifine/OptiFineForgeTweaker.class") == null;
             case "vintagefix.SimpleTextureMixin" -> ModDiscoverer.isModPresent("vintagefix");
             default -> true;
         };
