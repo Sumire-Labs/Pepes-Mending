@@ -52,6 +52,14 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes only the owner being able to change a machine's recipe settings, regardless of its security mode.
 
+### Minecraft
+
+- Uploads the block and item textures to the graphics card in large pieces instead of one by one, making every launch and resource reload faster. Turned off when OptiFine is installed.
+
+### Mystcraft
+
+- Speeds up drawing the symbol pages at startup, making every launch faster.
+
 ### Ocean API
 
 - Fixes a crash when looking up the water color of an unregistered biome.
