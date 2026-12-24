@@ -48,12 +48,14 @@ dependencies {
         "journeymap-32274:10140765", // 6.0.12
         "malisiscore-223896:2680892", // 6.5.1
         "malisisdoors-223891:2526674", // 7.3.0
+        "mcjtylib-233105:2745846", // 3.5.4
         "mekanism-ce-unofficial-840735:9339590", // 10.0.5.222
         "mekanismceu-ae-upgrade-1606943:9130826", // 1.5.0
         "more-planets-gc-addon-261990:7163195", // 2.4.1
         "mystcraft-224599:2958490", // 0.13.7.06
         "ocean-api-1553824:8521103", // 1.0.1
         "planar-artifice-reflected-1549278:9729987", // 2.0.6
+        "rftools-224641:2861573", // 7.73
         "slashblade-241596:3039993", // r33
         "techguns-ce-1417575:8818505", // 2.2.0.1
         "tofucraftreload-317469:3115668", // 0.1.0.9

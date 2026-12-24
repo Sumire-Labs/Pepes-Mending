@@ -98,6 +98,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes smelteries deleting their items when broken.
 
+### RFTools
+
+- Fixes a crash when moving the Modifier or Filter Module with the number keys while its window is open.
+
 ### SlashBlade
 
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.

@@ -28,6 +28,7 @@
     "moreplanets.BlockAntiGravityOreMixin",
     "moreplanets.BlockCreepMixin",
     "planarartifice.BlockSmelterPAMixin",
+    "rftools.HeldModuleContainerMixin",
     "techguns.BasicInventoryTileEntMixin",
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
