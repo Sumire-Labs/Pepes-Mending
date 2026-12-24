@@ -7,6 +7,8 @@
   "refmap": "@{MIXIN_REFMAP}",
   "target": "@env(DEFAULT)",
   "mixins": [
+    "agricraft.AgriPlantsMixin",
+    "agricraft.AgriTextureAccessor",
     "arsmagica2.EntityExtensionMixin",
     "botanicadds.IngredientAnythingMixin",
     "expandedevents.ContainerEnchantmentMixin",

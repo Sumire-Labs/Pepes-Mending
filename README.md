@@ -8,6 +8,7 @@ Patches for a mod only apply when that mod is installed. Install Pepe's Mending 
 
 | Mod | Fix |
 | --- | --- |
+| AgriCraft | The seeds and crops of Ars Magica 2's plants had no texture. |
 | Ars Magica 2 | Burnout never went down at magic level 0, so a full burnout bar drained hunger forever. |
 | Botanic Additions | The mana tesseract recipe froze JEI/HEI, because one ingredient listed every item in the game. It now shows a few examples and still accepts any item. |
 | Expanded Events | On Cleanroom, enchanting asked for 32767 lapis and did nothing. |

@@ -34,6 +34,7 @@ dependencies {
 
     // Patched mods, and mods those patches call. Only needed to compile: patches for a missing mod are never applied.
     listOf(
+        "agricraft-refitted-1459246:8174029", // 2.18.0
         "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
         "botanic-additions-310637:2939405", // 12.2.6
         "codechicken-lib-cre-1328922:9293424", // 3.3.10
