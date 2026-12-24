@@ -27,7 +27,8 @@
     "moreplanets.BlockCreepMixin",
     "planarartifice.BlockSmelterPAMixin",
     "techguns.BasicInventoryTileEntMixin",
-    "traders.EntityAITraderWanderMixin"
+    "traders.EntityAITraderWanderMixin",
+    "valkyrienskies.ValkyrienSkiesControlMixin"
   ],
   "client": [
     "buildcraft.ClientProxyMixin",

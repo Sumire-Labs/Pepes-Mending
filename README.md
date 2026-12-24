@@ -97,6 +97,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a client crash when a chunk with a Turret, Dungeon Scanner, Dungeon Generator, or Upgrade Bench is sent again.
 
+### Valkyrien Skies (Rifted Valkyrium)
+
+- Fixes players being disconnected when they use the controls or a wire on a dedicated server. The server and all players need this mod for that.
+
 ### VintageFix
 
 - Fixes textures staying in memory after they were sent to the graphics card.
