@@ -38,7 +38,16 @@
     "slashblade.BladeSpecialRenderMixin",
     "vintagefix.SimpleTextureMixin"
   ],
-  "server": [],
+  "server": [
+    "minecraft.AxisAlignedBBServerMixin",
+    "minecraft.BiomeServerMixin",
+    "minecraft.EntityItemServerMixin",
+    "minecraft.EntityServerMixin",
+    "minecraft.EnumDyeColorServerMixin",
+    "minecraft.ItemRecordServerMixin",
+    "minecraft.PlayerCapabilitiesServerMixin",
+    "minecraft.WorldServerMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
