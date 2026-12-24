@@ -28,6 +28,7 @@
     "moreplanets.BlockCreepMixin",
     "planarartifice.BlockSmelterPAMixin",
     "techguns.BasicInventoryTileEntMixin",
+    "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
     "valkyrienskies.ItemVSWrenchMixin",
     "valkyrienskies.ValkyrienSkiesControlMixin",

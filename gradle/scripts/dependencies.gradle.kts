@@ -55,6 +55,7 @@ dependencies {
         "planar-artifice-reflected-1549278:9729987", // 2.0.6
         "slashblade-241596:3039993", // r33
         "techguns-ce-1417575:8818505", // 2.2.0.1
+        "tofucraftreload-317469:3115668", // 0.1.0.9
         "wandering-traders-backport-1257940:7743810" // 1.0.2
     ).forEach { add("compileOnly", modUtils.deobfuscate("curse.maven:$it")) }
 }

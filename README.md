@@ -102,6 +102,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a client crash when a chunk with a Turret, Dungeon Scanner, Dungeon Generator, or Upgrade Bench is sent again.
 
+### TofuCraft Reload
+
+- Fixes a crash when shift-clicking in the Salt Furnace.
+
 ### Valkyrien Skies (Rifted Valkyrium)
 
 - Fixes the Ship Helm, Speed Telegraph and Lift Lever, which didn't work and couldn't be broken on dedicated servers.
