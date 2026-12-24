@@ -23,6 +23,8 @@
     "minecraft.BlockPosMixin",
     "minecraft.CommandHandlerMixin",
     "moreplanets.BeaconColorMixin",
+    "moreplanets.BlockAntiGravityOreMixin",
+    "moreplanets.BlockCreepMixin",
     "planarartifice.BlockSmelterPAMixin",
     "techguns.BasicInventoryTileEntMixin",
     "traders.EntityAITraderWanderMixin"

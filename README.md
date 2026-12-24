@@ -75,6 +75,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### More Planets
 
 - Fixes a server crash when a beacon shines through tinted glass or Glowing Hardened Ice.
+- Fixes the server freezing when anti-gravity blocks or Gravity Creep float up next to chunks that aren't loaded.
 
 ### Mystcraft
 
