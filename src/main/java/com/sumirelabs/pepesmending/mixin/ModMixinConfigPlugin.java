@@ -35,6 +35,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
             case "bogosorter.RefillHandlerMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
             case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
             case "journeymap.ForgeClientHooksMixin" -> ModDiscoverer.isModPresent("codechickenlib");
+            case "vintagefix.SimpleTextureMixin" -> ModDiscoverer.isModPresent("vintagefix");
             default -> true;
         };
     }

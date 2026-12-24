@@ -28,7 +28,8 @@
     "hei.ConfigMixin",
     "journeymap.ForgeClientHooksMixin",
     "oceanapi.OceanAPIConfigMixin",
-    "slashblade.BladeSpecialRenderMixin"
+    "slashblade.BladeSpecialRenderMixin",
+    "vintagefix.SimpleTextureMixin"
   ],
   "server": [],
   "injectors": {

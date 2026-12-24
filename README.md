@@ -64,6 +64,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a client crash when a chunk with a Turret, Dungeon Scanner, Dungeon Generator, or Upgrade Bench is sent again.
 
+### VintageFix
+
+- Fixes textures staying in memory after they were sent to the graphics card.
+
 ### Wandering Traders Backport
 
 - Fixes server lag caused by traders endlessly searching for a path to a place they can't reach.
