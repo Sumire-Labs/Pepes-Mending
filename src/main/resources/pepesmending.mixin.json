@@ -16,6 +16,7 @@
   ],
   "client": [
     "journeymap.ForgeClientHooksMixin",
+    "oceanapi.OceanAPIConfigMixin",
     "slashblade.BladeSpecialRenderMixin"
   ],
   "server": [],

@@ -13,6 +13,7 @@ Patches for a mod only apply when that mod is installed. Install Pepe's Mending 
 | Expanded Events | On Cleanroom, enchanting asked for 32767 lapis and did nothing. |
 | JourneyMap | Mapping blocks with CodeChickenLib models, such as Thermal Expansion machines, filled the log with errors. |
 | MekanismCEu AE Upgrade | Only the owner could change recipe settings. Now anyone the machine's security mode lets in can. |
+| Ocean API | The game crashed when something asked for the water color of an unregistered biome, such as JEI/HEI showing Extra Utilities 2 biome markers for Galacticraft's space biomes. |
 | SlashBlade | The durability gauge always looked full on the hotbar when Gnetum is installed. |
 | Techguns | The client crashed when a chunk with a turret, dungeon scanner, dungeon generator or armor bench was sent again, for example after a respawn. |
 | Wandering Traders Backport | A trader that could not reach its target searched for a path every tick and slowed the server down. It now waits 2 seconds between searches. |
