@@ -191,8 +191,6 @@ tokenEnvoy {
         set("MOD_VERSION", modVersion)
         set("MOD_UPDATE_JSON", propertyString("mod_update_json"))
         set("MOD_PACKAGE", modPackage)
-        set("CLIENT_PROXY", "$modPackage.proxy.ClientProxy")
-        set("SERVER_PROXY", "$modPackage.proxy.CommonProxy")
         set("MIXIN_REFMAP", mixinRefmap)
         set("MOD_ID_JSON", JsonOutput.toJson(modId))
         set("MOD_NAME_JSON", JsonOutput.toJson(modName))
@@ -213,7 +211,6 @@ tokenEnvoy {
 
 tasks.processResources {
     filteringCharset = "UTF-8"
-    rename("modid.mixin.json", "$modId.mixin.json")
 }
 tasks.withType<JavaCompile>().configureEach { options.encoding = "UTF-8" }
 if (modernSyntax) {
