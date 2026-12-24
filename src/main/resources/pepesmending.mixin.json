@@ -10,7 +10,8 @@
     "arsmagica2.EntityExtensionMixin",
     "botanicadds.IngredientAnythingMixin",
     "expandedevents.ContainerEnchantmentMixin",
-    "mekceuaeupgrade.AERecipeProfileManagerMixin"
+    "mekceuaeupgrade.AERecipeProfileManagerMixin",
+    "traders.EntityAITraderWanderMixin"
   ],
   "client": [
     "journeymap.ForgeClientHooksMixin",
