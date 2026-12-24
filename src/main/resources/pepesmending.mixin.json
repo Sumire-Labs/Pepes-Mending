@@ -28,6 +28,7 @@
     "planarartifice.BlockSmelterPAMixin",
     "techguns.BasicInventoryTileEntMixin",
     "traders.EntityAITraderWanderMixin",
+    "valkyrienskies.ItemVSWrenchMixin",
     "valkyrienskies.ValkyrienSkiesControlMixin",
     "valkyrienskies.VSWorldPhysicsLoopMixin"
   ],
