@@ -41,6 +41,8 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
         return switch (patch) {
             case "bogosorter.RefillHandlerMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
             case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
+            // JEI and old versions of HEI have no groups.
+            case "hei.IngredientFilterMixin" -> exists("mezz/jei/ingredients/group/CollapsedGroupIngredient.class");
             // JourneyMap 5 does not have what these need.
             case "journeymap.FileHandlerMixin", "journeymap.MinecraftMixin" ->
                 exists("journeymap/api/v2/client/ui/component/LayeredScreen.class");

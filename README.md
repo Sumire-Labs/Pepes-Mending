@@ -126,6 +126,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Had Enough Items
 
 - Always starts HEI in the background, so the main menu shows sooner.
+- Counts the pages of the item list once per change instead of twice per frame, making windows faster.
 
 ### Ice and Fire: RotN Edition
 
