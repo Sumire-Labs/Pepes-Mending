@@ -1,0 +1,37 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "randomthings"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "randomthings:solardiviningrod"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "galacticraftplanets:basic_item_venus"
+    }
+  ],
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "RSR",
+    "SES",
+    "S S"
+  ],
+  "key": {
+    "R": {
+      "item": "galacticraftplanets:basic_item_venus",
+      "data": 4
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "E": {
+      "item": "minecraft:spider_eye"
+    }
+  },
+  "result": {
+    "item": "randomthings:solardiviningrod"
+  }
+}

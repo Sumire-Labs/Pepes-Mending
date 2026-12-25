@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "randomthings"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "randomthings:setroriumdiviningrod"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "moreplanets:setrorium_shard"
+    }
+  ],
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "RSR",
+    "SES",
+    "S S"
+  ],
+  "key": {
+    "R": {
+      "item": "moreplanets:setrorium_shard"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "E": {
+      "item": "minecraft:spider_eye"
+    }
+  },
+  "result": {
+    "item": "randomthings:setroriumdiviningrod"
+  }
+}
