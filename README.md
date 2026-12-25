@@ -160,6 +160,8 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Mystcraft
 
 - Speeds up drawing the symbol pages at startup, making every launch faster.
+- Frees over 40 MB of memory on servers and in single player, and again for every loaded age.
+- Stops the server from pausing for about 0.2 s at its start and while someone explores an age.
 - Fixes lakes in ages reaching into chunks that are not generated yet.
 
 ### Natural Pledge
