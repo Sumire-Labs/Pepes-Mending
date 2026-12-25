@@ -134,6 +134,7 @@
     "mystcraft.PageBuilderMixin",
     "mystcraft.PageSpriteMixin",
     "oceanapi.OceanAPIConfigMixin",
+    "oceanicexpanse.ParticleBaseMixin",
     "slashblade.BladeSpecialRenderMixin",
     "stellarcore.ClasspathAssetIndexMixin",
     "stellarcore.DefaultResourcePackMixin",

@@ -13,6 +13,7 @@ import com.llamalad7.mixinextras.injector.v2.WrapWithCondition;
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.sumirelabs.pepesmending.minecraft.CullableParticle;
+import com.sumirelabs.pepesmending.minecraft.ParticleBatch;
 import com.sumirelabs.pepesmending.minecraft.ParticleCulling;
 
 import net.minecraft.client.particle.Particle;
@@ -52,9 +53,9 @@ public abstract class ParticleManagerMixin {
         return !((CullableParticle) particle).pepesmending$isOutside(partialTicks);
     }
 
-    /** These particles draw themselves. */
+    /** These particles draw themselves, and those of Oceanic Expanse are drawn together. */
     @WrapMethod(method = "renderLitParticles")
-    private void pepesmending$readLitView(Entity viewer, float partialTicks, Operation<Void> original) {
+    private void pepesmending$batchLit(Entity viewer, float partialTicks, Operation<Void> original) {
         if (fxLayers[3][0].isEmpty() && fxLayers[3][1].isEmpty()) {
             original.call(viewer, partialTicks);
             return;
@@ -63,7 +64,12 @@ public abstract class ParticleManagerMixin {
         ParticleCulling.start(world, viewer.prevPosX + (viewer.posX - viewer.prevPosX) * partialTicks,
             viewer.prevPosY + (viewer.posY - viewer.prevPosY) * partialTicks,
             viewer.prevPosZ + (viewer.posZ - viewer.prevPosZ) * partialTicks);
-        original.call(viewer, partialTicks);
+        ParticleBatch.start();
+        try {
+            original.call(viewer, partialTicks);
+        } finally {
+            ParticleBatch.stop();
+        }
     }
 
     @WrapWithCondition(
@@ -71,10 +77,12 @@ public abstract class ParticleManagerMixin {
         at = @At(
             value = "INVOKE",
             target = "Lnet/minecraft/client/particle/Particle;renderParticle(Lnet/minecraft/client/renderer/BufferBuilder;Lnet/minecraft/entity/Entity;FFFFFF)V"))
-    private boolean pepesmending$onlyLitOnScreen(Particle particle, BufferBuilder buffer, Entity viewer,
-                                                 float partialTicks, float rotationX, float rotationZ, float rotationYZ,
-                                                 float rotationXY, float rotationXZ) {
-        return !((CullableParticle) particle).pepesmending$isOutside(partialTicks);
+    private boolean pepesmending$prepareLit(Particle particle, BufferBuilder buffer, Entity viewer, float partialTicks,
+                                            float rotationX, float rotationZ, float rotationYZ, float rotationXY,
+                                            float rotationXZ) {
+        if (((CullableParticle) particle).pepesmending$isOutside(partialTicks)) return false;
+        ParticleBatch.prepare(particle);
+        return true;
     }
 
 }

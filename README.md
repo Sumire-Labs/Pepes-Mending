@@ -201,6 +201,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Oceanic Expanse
 
+- Draws its particles together instead of one by one, making places with many of them faster, for example around glow squids.
 - Fixes an error on dedicated servers when using Bleak Mulch.
 - Fixes server lag caused by turtles and crabs that spawn on beaches without a limit.
 - Fixes the missing sound of a trident hitting a mob.
