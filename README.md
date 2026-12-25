@@ -148,6 +148,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Speeds up drawing the symbol pages at startup, making every launch faster.
 - Fixes lakes in ages reaching into chunks that are not generated yet.
 
+### Natural Pledge
+
+- Fixes the Arrow of Ascension, which couldn't be crafted.
+
 ### Ocean API
 
 - Fixes a crash when looking up the water color of an unregistered biome.
