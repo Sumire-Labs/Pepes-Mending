@@ -12,6 +12,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes missing seed and crop textures for Ars Magica 2's plants.
 
+### Aoyama's Modern Font
+
+- Fixes short freezes when characters, above all Japanese ones, show up for the first time.
+
 ### Aqua Acrobatics
 
 - Keeps Aqua Acrobatics from reloading all resources at startup, making every launch faster.
