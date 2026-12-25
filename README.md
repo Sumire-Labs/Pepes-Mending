@@ -71,6 +71,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Always starts HEI in the background, so the main menu shows sooner.
 
+### Ice and Fire: RotN Edition
+
+- Halves the pause of the server when a dragon cave is generated.
+
 ### JourneyMap
 
 - Fixes log spam when mapping blocks that use CodeChickenLib models, such as Thermal Expansion machines.

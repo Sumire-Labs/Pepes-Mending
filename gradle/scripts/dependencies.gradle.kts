@@ -48,6 +48,7 @@ dependencies {
         "expanded-events-1396395:10252153", // 1.3.5
         "extra-utilities-225561:2678374", // 1.9.9
         "had-enough-items-557549:10161990", // 4.39.0
+        "ice-and-fire-rotn-edition-457668:9640412", // 2.1.0
         "inventory-bogosorter-632327:8231600", // 1.6.4
         "journeymap-32274:10140765", // 6.0.12
         "malisiscore-223896:2680892", // 6.5.1
