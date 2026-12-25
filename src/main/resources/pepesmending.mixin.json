@@ -38,6 +38,7 @@
     "moreplanets.BeaconColorMixin",
     "moreplanets.BlockAntiGravityOreMixin",
     "moreplanets.BlockCreepMixin",
+    "mystcraft.WorldGenLakesAdvMixin",
     "oceanicexpanse.BeachAnimalMixin",
     "oceanicexpanse.ItemBleakMixin",
     "opencomputers.AssemblerMixin",

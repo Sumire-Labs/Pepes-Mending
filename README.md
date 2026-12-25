@@ -110,6 +110,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Mystcraft
 
 - Speeds up drawing the symbol pages at startup, making every launch faster.
+- Fixes lakes in ages reaching into chunks that are not generated yet.
 
 ### Ocean API
 
