@@ -223,6 +223,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.
 - Keeps Blast Edge from checking the rain for every living entity in every tick, making the server faster.
 
+### StellarCore
+
+- Fixes numbers in saved data that are almost whole, such as a height of 63.99999999999999, being cut off to the next lower one.
+
 ### Techguns
 
 - Fixes a client crash when a chunk with a Turret, Dungeon Scanner, Dungeon Generator, or Upgrade Bench is sent again.

@@ -64,6 +64,7 @@
     "rftools.HeldModuleContainerMixin",
     "riftlib.AnimatedLocatorMixin",
     "slashblade.BlastEdgeMixin",
+    "stellarcore.NBTTagPrimitivePoolMixin",
     "techguns.BasicInventoryTileEntMixin",
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
