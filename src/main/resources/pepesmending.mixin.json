@@ -37,6 +37,8 @@
     "moreplanets.BlockAntiGravityOreMixin",
     "moreplanets.BlockCreepMixin",
     "oceanicexpanse.ItemBleakMixin",
+    "opencomputers.EarlyResultMixin",
+    "opencomputers.SuckResultMixin",
     "planarartifice.BlockSmelterPAMixin",
     "railcraft.RailcraftContainerMixin",
     "randomthings.TileEntityGlobalChatDetectorMixin",
