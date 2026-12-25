@@ -48,9 +48,13 @@
     "techguns.BasicInventoryTileEntMixin",
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
+    "valkyrienskies.EntityDraggableInvoker",
+    "valkyrienskies.EventsCommonMixin",
     "valkyrienskies.ItemVSWrenchMixin",
+    "valkyrienskies.PhysXWorldBackendMixin",
     "valkyrienskies.ValkyrienSkiesControlMixin",
-    "valkyrienskies.VSWorldPhysicsLoopMixin"
+    "valkyrienskies.VSWorldPhysicsLoopMixin",
+    "valkyrienskies.WorldServerShipManagerMixin"
   ],
   "client": [
     "buildcraft.ClientProxyMixin",
