@@ -134,6 +134,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes the server freezing with Valkyrien Skies when the position of an entity is broken.
 - Fixes sounds of Extra Biome Travels, Mutant Creatures and other mods that caused errors instead of playing on dedicated servers.
 
+### More MekaSuit Modules
+
+- Fixes the Automatic Extinguish, Knockback Control, Execution and Percentage Damage Limit Unit, which couldn't be crafted.
+
 ### More Planets
 
 - Fixes a server crash when a beacon shines through tinted glass or Glowing Hardened Ice.

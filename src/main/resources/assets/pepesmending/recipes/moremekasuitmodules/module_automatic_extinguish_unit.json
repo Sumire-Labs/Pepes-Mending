@@ -1,0 +1,51 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "moremekasuitmodules"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "moremekasuitmodules:module_automatic_extinguish_unit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:modulebase"
+    }
+  ],
+  "type": "mekanism:ore_shaped",
+  "pattern": [
+    "FBF",
+    "AMA",
+    "CWC"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "alloyElite"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitElite"
+    },
+    "C": {
+      "item": "minecraft:cauldron"
+    },
+    "F": {
+      "item": "minecraft:magma_cream"
+    },
+    "M": {
+      "item": "mekanism:modulebase"
+    },
+    "W": {
+      "type": "mekanism:item_nbt",
+      "item": "minecraft:potion",
+      "nbt": {
+        "Potion": "minecraft:water"
+      }
+    }
+  },
+  "result": {
+    "item": "moremekasuitmodules:module_automatic_extinguish_unit"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "moremekasuitmodules"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "moremekasuitmodules:module_execution_unit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:modulebase"
+    }
+  ],
+  "type": "mekanism:ore_shaped",
+  "pattern": [
+    "ABA",
+    "SMS",
+    "RBR"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "alloyUltimate"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitUltimate"
+    },
+    "M": {
+      "item": "mekanism:modulebase"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "S": {
+      "item": "minecraft:diamond_sword"
+    }
+  },
+  "result": {
+    "item": "moremekasuitmodules:module_execution_unit"
+  }
+}

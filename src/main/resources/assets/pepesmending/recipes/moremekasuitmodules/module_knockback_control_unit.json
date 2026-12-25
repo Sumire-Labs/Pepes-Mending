@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "moremekasuitmodules"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "moremekasuitmodules:module_knockback_control_unit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:modulebase"
+    }
+  ],
+  "type": "mekanism:ore_shaped",
+  "pattern": [
+    "PBP",
+    "AMA",
+    "PSP"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "alloyElite"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitElite"
+    },
+    "M": {
+      "item": "mekanism:modulebase"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "S": {
+      "item": "minecraft:diamond_sword"
+    }
+  },
+  "result": {
+    "item": "moremekasuitmodules:module_knockback_control_unit"
+  }
+}

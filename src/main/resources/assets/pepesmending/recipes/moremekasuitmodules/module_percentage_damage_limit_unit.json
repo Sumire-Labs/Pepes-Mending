@@ -1,0 +1,48 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "moremekasuitmodules"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "moremekasuitmodules:module_percentage_damage_limit_unit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:modulebase"
+    }
+  ],
+  "type": "mekanism:ore_shaped",
+  "pattern": [
+    "CBC",
+    "AMA",
+    "RGR"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "alloyUltimate"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitUltimate"
+    },
+    "C": {
+      "item": "minecraft:golden_apple",
+      "data": 0
+    },
+    "G": {
+      "item": "minecraft:ghast_tear"
+    },
+    "M": {
+      "item": "mekanism:modulebase"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "result": {
+    "item": "moremekasuitmodules:module_percentage_damage_limit_unit"
+  }
+}
