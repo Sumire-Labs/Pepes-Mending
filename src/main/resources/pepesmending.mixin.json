@@ -25,6 +25,7 @@
     "forge.CraftingHelperMixin",
     "forge.WorldMixin",
     "ic2.ItemToolPainterMixin",
+    "ic2.RecipeResolverMixin",
     "iceandfire.DragonCaveMixin",
     "loliasm.ItemStackMixin",
     "malisiscore.MultiBlockMixin",

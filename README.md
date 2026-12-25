@@ -78,6 +78,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### IndustrialCraft 2
 
 - Fixes the Recycler's JEI/HEI page, which was empty.
+- Fixes log spam while IC2 calculates the UU values of SlashBlade's blades.
 
 ### JourneyMap
 
