@@ -184,6 +184,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Quark
 
 - Fixes dungeons often reaching into chunks that are not generated yet, which slowed down exploring.
+- Fixes basalt, which couldn't be crafted from Biotite.
 
 ### Railcraft
 

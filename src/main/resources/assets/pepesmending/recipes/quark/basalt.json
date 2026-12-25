@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "quark"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "quark:basalt"
+    }
+  ],
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "BI",
+    "IB"
+  ],
+  "key": {
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "cobblestone"
+    },
+    "I": {
+      "type": "forge:ore_dict",
+      "ore": "gemEnderBiotite"
+    }
+  },
+  "result": {
+    "item": "quark:basalt",
+    "data": 0,
+    "count": 4
+  }
+}
