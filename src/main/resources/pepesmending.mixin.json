@@ -58,6 +58,7 @@
     "planarartifice.BlockSmelterPAMixin",
     "quark.SlabsToBlocksMixin",
     "quark.VariedDungeonsMixin",
+    "raids.WorldDataRaidsMixin",
     "railcraft.RailcraftContainerMixin",
     "randomthings.EntityTimeAcceleratorMixin",
     "randomthings.TileEntityGlobalChatDetectorMixin",

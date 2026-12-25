@@ -205,6 +205,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes basalt, which couldn't be crafted from Biotite.
 - Fixes blocks made from two slabs, such as Chiseled Sandstone, Purpur Pillars and Item Racks, which turned back into the block of the slabs.
 
+### Raids Backport
+
+- Fixes raids outside the Overworld being forgotten in every tick, which also slowed down the server.
+
 ### Railcraft
 
 - Fixes a crash when right-clicking the Redstone Flux Loader or Unloader.
