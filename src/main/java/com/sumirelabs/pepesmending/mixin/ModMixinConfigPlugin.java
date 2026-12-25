@@ -31,7 +31,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
 
     /**
      * A patch whose target mod is missing never gets here, because its target class never loads. Only patches for
-     * Minecraft classes or for two mods at once are listed.
+     * Minecraft classes, for two mods at once or for certain versions of a mod are listed.
      */
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
@@ -39,15 +39,19 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
         return switch (patch) {
             case "bogosorter.RefillHandlerMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
             case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
+            // JourneyMap 5 does not have what this needs.
+            case "journeymap.MinecraftMixin" -> exists("journeymap/api/v2/client/ui/component/LayeredScreen.class");
             case "journeymap.ForgeClientHooksMixin" -> ModDiscoverer.isModPresent("codechickenlib");
-            case "journeymap.MinecraftMixin" -> ModDiscoverer.isModPresent("journeymap");
             case "loliasm.ItemStackMixin" -> ModDiscoverer.isModPresent("loliasm");
             // OptiFine brings its own TextureMap.
-            case "minecraft.TextureMapMixin" -> getClass().getClassLoader()
-                .getResource("optifine/OptiFineForgeTweaker.class") == null;
+            case "minecraft.TextureMapMixin" -> !exists("optifine/OptiFineForgeTweaker.class");
             case "vintagefix.SimpleTextureMixin" -> ModDiscoverer.isModPresent("vintagefix");
             default -> true;
         };
+    }
+
+    private boolean exists(String classFile) {
+        return getClass().getClassLoader().getResource(classFile) != null;
     }
 
     @Override
