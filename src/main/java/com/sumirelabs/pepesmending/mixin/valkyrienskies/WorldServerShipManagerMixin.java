@@ -14,14 +14,11 @@ import com.sumirelabs.pepesmending.valkyrienskies.ShipPresence;
 @Mixin(targets = "org.valkyrienskies.mod.common.ships.ship_world.WorldServerShipManager", remap = false)
 public abstract class WorldServerShipManagerMixin implements ShipPresence {
 
-    /** Entities that just lost their ship need a moment to come to rest. */
-    @Unique private static final int PEPESMENDING$GRACE_TICKS = 200;
-
     @Unique private int pepesmending$ticksWithoutShips;
 
     @Inject(method = "tick", at = @At("HEAD"))
     private void pepesmending$count(CallbackInfo ci) {
-        if (pepesmending$ticksWithoutShips <= PEPESMENDING$GRACE_TICKS) pepesmending$ticksWithoutShips++;
+        if (pepesmending$ticksWithoutShips <= GRACE_TICKS) pepesmending$ticksWithoutShips++;
     }
 
     /** Runs for every ship of the dimension, whether it is loaded or not. */
@@ -37,7 +34,7 @@ public abstract class WorldServerShipManagerMixin implements ShipPresence {
 
     @Override
     public boolean pepesmending$hasShips() {
-        return pepesmending$ticksWithoutShips <= PEPESMENDING$GRACE_TICKS;
+        return pepesmending$ticksWithoutShips <= GRACE_TICKS;
     }
 
 }

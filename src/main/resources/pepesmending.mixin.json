@@ -72,6 +72,7 @@
     "valkyrienskies.AnchoredMountMixin",
     "valkyrienskies.EntityDraggableInvoker",
     "valkyrienskies.EntityMixin",
+    "valkyrienskies.EntityShipDraggableMixin",
     "valkyrienskies.EventsCommonMixin",
     "valkyrienskies.ItemVSWrenchMixin",
     "valkyrienskies.LevitationUtilMixin",
