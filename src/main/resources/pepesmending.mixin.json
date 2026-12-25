@@ -25,6 +25,7 @@
     "extrautils2.BlockCreativeHarvestMixin",
     "forge.ChunkAccessor",
     "forge.CraftingHelperMixin",
+    "forge.ForgeHooksMixin",
     "forge.WorldMixin",
     "ic2.ItemToolPainterMixin",
     "ic2.RecipeResolverMixin",

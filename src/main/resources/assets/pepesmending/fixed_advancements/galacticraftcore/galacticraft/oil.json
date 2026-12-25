@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "galacticraftcore"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "buildcraftenergy"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "minecraft:item_exists",
+        "item": "galacticraftcore:bucket_oil"
+      }
+    }
+  ],
+  "display": {
+    "icon": {
+      "item": "forge:bucketfilled",
+      "nbt": "{FluidName:\"oil\",Amount:1000}"
+    },
+    "title": {
+      "translate": "advancement.galacticraft.oil.title"
+    },
+    "description": {
+      "translate": "advancement.galacticraft.oil.description"
+    }
+  },
+  "parent": "galacticraftcore:galacticraft/compressor",
+  "criteria": {
+    "in_oil": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "buildcraftenergy:fluid_block_oil_heat_0"
+      }
+    }
+  }
+}

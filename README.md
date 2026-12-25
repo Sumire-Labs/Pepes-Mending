@@ -21,6 +21,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes burnout never recovering after touching liquid essence at magic level 0, which kept draining hunger.
 - Fixes the Bound Bow, which couldn't shoot.
 
+### Baubley Heart Canisters
+
+- Fixes the advancements from the Green Heart on, which were missing.
+
 ### BetterNether
 
 - Fixes the Chest of Drawers deleting its items when broken.
@@ -80,6 +84,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Keeps mod files open while the game loads instead of opening them again and again, making every launch faster.
 - Fixes blocks at the edge of a newly generated chunk causing the next chunk to be generated as well.
+
+### Galacticraft
+
+- Fixes the advancements for oil, the refinery and rocket fuel, which were missing with BuildCraft.
 
 ### Had Enough Items
 
