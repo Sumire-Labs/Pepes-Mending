@@ -119,6 +119,7 @@
     "galacticraft.ClientProxyCoreMixin",
     "hei.ConfigMixin",
     "hei.IngredientFilterMixin",
+    "hei.IngredientRendererMixin",
     "journeymap.FileHandlerMixin",
     "journeymap.ForgeClientHooksMixin",
     "journeymap.LayeredScreenAccessor",
