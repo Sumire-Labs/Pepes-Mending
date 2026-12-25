@@ -151,6 +151,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Minecraft
 
 - Speeds up sending block and item textures to the graphics card, making every launch and resource reload faster. Turned off when OptiFine is installed.
+- Speeds up loading all other textures, such as those of windows and effects. Turned off when OptiFine is installed.
 - Speeds up saving and unloading chunks when many blocks wait for an update, making exploring smoother.
 - Restores small methods that only the client has but that mods also use on the server. This fixes items, mobs and commands of Ars Magica 2, Blood Magic, Botania Applie, CloudWorks, Compact Machines, Cyclic, Galacticraft, MFFS, Raids Backport and The One Probe on dedicated servers.
 - Fixes errors when completing commands of CoFH Core, CodeChickenLib, Galacticraft, MalisisCore and Mystcraft with Tab.

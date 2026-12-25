@@ -45,8 +45,9 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
             case "journeymap.MinecraftMixin" -> exists("journeymap/api/v2/client/ui/component/LayeredScreen.class");
             case "journeymap.ForgeClientHooksMixin" -> ModDiscoverer.isModPresent("codechickenlib");
             case "loliasm.ItemStackMixin" -> ModDiscoverer.isModPresent("loliasm");
-            // OptiFine brings its own TextureMap.
-            case "minecraft.TextureMapMixin" -> !exists("optifine/OptiFineForgeTweaker.class");
+            // OptiFine brings its own versions of these classes.
+            case "minecraft.TextureMapMixin", "minecraft.TextureUtilMixin" ->
+                !exists("optifine/OptiFineForgeTweaker.class");
             case "moreplanets.EventHooksCommonMixin" -> ModDiscoverer.isModPresent("moreplanets");
             case "roughlyenoughids.BlockStateContainerMixin" -> ModDiscoverer.isModPresent("jeid");
             case "stellarcore.DefaultResourcePackMixin" -> ModDiscoverer.isModPresent("stellar_core");

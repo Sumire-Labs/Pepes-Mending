@@ -122,6 +122,7 @@
     "mekeng.GasPartModelsMixin",
     "minecraft.MinecraftAccessor",
     "minecraft.TextureMapMixin",
+    "minecraft.TextureUtilMixin",
     "mystcraft.PageBuilderMixin",
     "mystcraft.PageSpriteMixin",
     "oceanapi.OceanAPIConfigMixin",
