@@ -70,7 +70,9 @@
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
     "valkyrienskies.AnchoredMountMixin",
+    "valkyrienskies.EntityCollisionInjectorMixin",
     "valkyrienskies.EntityDraggableInvoker",
+    "valkyrienskies.EntityDraggableMixin",
     "valkyrienskies.EntityMixin",
     "valkyrienskies.EntityShipDraggableMixin",
     "valkyrienskies.EventsCommonMixin",
@@ -78,11 +80,15 @@
     "valkyrienskies.LevitationUtilMixin",
     "valkyrienskies.PhysXWorldBackendMixin",
     "valkyrienskies.ShipCapabilitiesAccessor",
+    "valkyrienskies.ShipManagersMixin",
+    "valkyrienskies.ShipWaterVolumeMixin",
+    "valkyrienskies.ShipWorldMixin",
     "valkyrienskies.VSWorldPhysicsLoopMixin",
     "valkyrienskies.ValkyrienSkiesControlMixin",
     "valkyrienskies.ValkyrienUtilsMixin",
     "valkyrienskies.WorldMixin",
-    "valkyrienskies.WorldServerShipManagerMixin"
+    "valkyrienskies.WorldServerShipManagerMixin",
+    "valkyrienskies.WorldShipLoadingControllerMixin"
   ],
   "client": [
     "arcanearchives.TintUtilsMixin",
