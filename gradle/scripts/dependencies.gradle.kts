@@ -44,6 +44,7 @@ dependencies {
         "botania-ceu-1179448:9249272", // r1.10-377
         "botanic-additions-310637:2939405", // 12.2.6
         "buildcraft-lib-311410:6376382", // 8.0.0, the full jar has a duplicate entry that RFG cannot read
+        "carry-on-274259:10561339", // 1.12.8
         "codechicken-lib-cre-1328922:9293424", // 3.3.10
         "cofh-core-69162:2920433", // 4.6.6.1
         "cyclic-239286:4075832", // 1.20.14

@@ -40,6 +40,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
         String patch = mixinClassName.substring(mixinPackage.length() + 1);
         return switch (patch) {
             case "bogosorter.RefillHandlerMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
+            case "carryon.PickupHandlerMixin" -> ModDiscoverer.isModPresent("mekanism");
             case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
             // JEI and old versions of HEI have no groups.
             case "hei.IngredientFilterMixin" -> exists("mezz/jei/ingredients/group/CollapsedGroupIngredient.class");

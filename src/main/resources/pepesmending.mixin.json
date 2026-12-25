@@ -20,6 +20,7 @@
     "botanicadds.IngredientAnythingMixin",
     "buildcraft.FacadeStateManagerMixin",
     "buildcraft.ScriptableRegistryMixin",
+    "carryon.PickupHandlerMixin",
     "cloudworks.CloudworksBootstrapMixin",
     "cloudworks.QIOResourceDescriptorMixin",
     "cofhcore.ContainerCoreMixin",
