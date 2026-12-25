@@ -195,6 +195,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Quantum Things
 
+- Fixes the Time in a Bottle having no effect on Mekanism's machines while still using up its time.
 - Fixes chat messages getting lost because of a Global Chat Detector.
 - Fixes the divining rods for Illenium, Zyptorium, Setrorium and Solar Ore, which couldn't be crafted.
 
