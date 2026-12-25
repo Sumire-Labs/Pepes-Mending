@@ -62,6 +62,7 @@ dependencies {
         "opencomputers-rescaled-1015826:8579406", // 1.9.1-beta
         "planar-artifice-reflected-1549278:9729987", // 2.0.6
         "quantum-things-1387363:9394738", // 1.3.1
+        "quark-rotn-edition-417392:9801951", // r1.6-194
         "railcraft-51195:3853491", // 12.1.0-beta-8
         "rftools-224641:2861573", // 7.73
         "slashblade-241596:3039993", // r33

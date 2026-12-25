@@ -136,6 +136,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes chat messages getting lost because of a Global Chat Detector.
 
+### Quark
+
+- Fixes dungeons often reaching into chunks that are not generated yet, which slowed down exploring.
+
 ### Railcraft
 
 - Fixes a crash when right-clicking the Redstone Flux Loader or Unloader.
