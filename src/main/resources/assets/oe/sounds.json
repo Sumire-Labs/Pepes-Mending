@@ -1,0 +1,11 @@
+{
+  "item.trident.pierce": {
+    "category": "neutral",
+    "subtitle": "subtitle.oe.trident.hit",
+    "sounds": [
+      "oe:entity/trident/pierce1",
+      "oe:entity/trident/pierce2",
+      "oe:entity/trident/pierce3"
+    ]
+  }
+}
