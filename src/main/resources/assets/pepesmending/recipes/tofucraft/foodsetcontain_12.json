@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tofucraft"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tofucraft:foodsetcontain"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tofucraft:tofu_material"
+    }
+  ],
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodDashi"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodSoysauce"
+    },
+    {
+      "item": "tofucraft:tofu_material",
+      "data": 2
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "tofucraft:foodsetcontain",
+    "data": 12
+  }
+}

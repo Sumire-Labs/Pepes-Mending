@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tofucraft"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tofucraft:foodset"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tofucraft:tofu_material"
+    }
+  ],
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodDashi"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "dustSalt"
+    },
+    {
+      "item": "tofucraft:tofu_material",
+      "data": 2
+    }
+  ],
+  "result": {
+    "item": "tofucraft:foodset",
+    "data": 26
+  }
+}

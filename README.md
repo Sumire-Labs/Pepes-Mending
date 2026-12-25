@@ -207,6 +207,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### TofuCraft Reload
 
 - Fixes a crash when shift-clicking in the Salt Furnace.
+- Fixes the eight dishes that are made with Soup Stock (dashi) and couldn't be crafted.
 
 ### Valkyrien Skies (Rifted Valkyrium)
 

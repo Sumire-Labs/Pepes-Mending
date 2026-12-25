@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tofucraft"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tofucraft:foodsetcontain"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tofucraft:material"
+    }
+  ],
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAlltofu"
+    },
+    {
+      "item": "tofucraft:material",
+      "data": 14
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodDashi"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "tofucraft:foodsetcontain",
+    "data": 9
+  }
+}

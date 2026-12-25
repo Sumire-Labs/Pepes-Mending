@@ -1,0 +1,46 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tofucraft"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tofucraft:foodsetcontain"
+    }
+  ],
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllbeefcooked"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "cropPotato"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "cropCarrot"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllsugar"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodSoysauce"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodDashi"
+    }
+  ],
+  "result": {
+    "item": "tofucraft:foodsetcontain",
+    "data": 11
+  }
+}
