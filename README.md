@@ -283,6 +283,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### VintageFix
 
+- Speeds up listing the assets of Minecraft and the mods, making every launch faster.
 - Fixes textures staying in memory after they were sent to the graphics card.
 
 ### Wandering Traders Backport
