@@ -61,6 +61,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Keeps Galacticraft, Fluidlogged API and OpenComputers from needlessly reading thousands of classes at startup, making every launch faster.
 - Keeps Java from copying the list of all files in signed mods for each of their classes, making every launch faster.
 
+### CloudWorks
+
+- Speeds up converting the recipes of all machines at startup, making every launch faster.
+
 ### CodeChickenLib
 
 - Uses the mod files that Forge keeps open instead of opening all of them again, making every launch faster.

@@ -19,6 +19,8 @@
     "botania.ItemBaubleMixin",
     "botanicadds.IngredientAnythingMixin",
     "buildcraft.ScriptableRegistryMixin",
+    "cloudworks.CloudworksBootstrapMixin",
+    "cloudworks.QIOResourceDescriptorMixin",
     "cofhcore.ContainerCoreMixin",
     "crossbows.ItemCrossbowMixin",
     "cyclic.ItemPistonWandMixin",
