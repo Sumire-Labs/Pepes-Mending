@@ -1,5 +1,6 @@
 package com.sumirelabs.pepesmending.cleanroom;
 
+import java.io.IOException;
 import java.net.URLClassLoader;
 
 import net.minecraft.launchwrapper.Launch;
@@ -28,6 +29,11 @@ public final class ClassLoading {
             ModClassRemap.install(foundation, loader);
         } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
             LOGGER.warn("Can't skip renaming in mod classes, so starting takes a little longer", e);
+        }
+        try {
+            SelectiveTransformer.install();
+        } catch (ReflectiveOperationException | IOException | RuntimeException | LinkageError e) {
+            LOGGER.warn("Can't keep coremods from reading every class, so starting takes a little longer", e);
         }
         try {
             ClassPathLookup.install(loader);

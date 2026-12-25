@@ -40,6 +40,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Cleanroom
 
 - Speeds up loading classes, making every launch faster. Cleanroom looked for each class in one mod after another and searched all of them for obfuscated names, which mods never contain.
+- Keeps Galacticraft, Fluidlogged API and OpenComputers from reading every class while the game loads, making every launch faster. They only change a few of them.
 
 ### CoFH Core
 
