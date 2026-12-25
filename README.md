@@ -12,6 +12,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes missing seed and crop textures for Ars Magica 2's plants.
 
+### Aqua Acrobatics
+
+- Keeps Aqua Acrobatics from reloading all resources at startup, making every launch faster.
+
 ### Arcane Archives
 
 - Fixes over a thousand errors in the log at every launch.
@@ -222,6 +226,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Quark
 
+- Keeps Quark from reloading all resources at startup, making every launch faster.
 - Fixes dungeons often reaching into chunks that are not generated yet, which slowed down exploring.
 - Fixes basalt, which couldn't be crafted from Biotite.
 - Fixes blocks made from two slabs, such as Chiseled Sandstone, Purpur Pillars and Item Racks, which turned back into the block of the slabs.

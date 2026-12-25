@@ -112,6 +112,8 @@
     "codechickenlib.CCBlockStateLoaderMixin",
     "dynaores.ClientProxyMixin",
     "dynaores.OreModelLoaderMixin",
+    "forge.SimpleReloadableResourceManagerMixin",
+    "forge.TexturePackProxyMixin",
     "galacticraft.ClientProxyCoreMixin",
     "hei.ConfigMixin",
     "journeymap.ForgeClientHooksMixin",
