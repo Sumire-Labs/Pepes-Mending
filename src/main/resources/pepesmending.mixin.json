@@ -143,6 +143,8 @@
     "oceanapi.OceanAPIConfigMixin",
     "oceanicexpanse.ParticleBaseMixin",
     "slashblade.BladeSpecialRenderMixin",
+    "soundphysics.ChunkMixin",
+    "soundphysics.SnapshotManagerMixin",
     "squirreltweaks.WorldStateMixin",
     "stellarcore.ClasspathAssetIndexMixin",
     "stellarcore.DefaultResourcePackMixin",

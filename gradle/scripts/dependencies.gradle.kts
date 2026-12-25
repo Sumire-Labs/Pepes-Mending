@@ -72,6 +72,7 @@ dependencies {
         "rftools-224641:2861573", // 7.73
         "riftlibrary-1391725:10223996", // 2.4.0
         "slashblade-241596:3039993", // r33
+        "sound-physics-remixin-951159:9117712", // 1.3.2-beta
         "techguns-ce-1417575:8818505", // 2.2.0.1
         "tofucraftreload-317469:3115668", // 0.1.0.9
         "wandering-traders-backport-1257940:7743810" // 1.0.2

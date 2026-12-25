@@ -277,6 +277,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.
 - Keeps Blast Edge from checking the rain for every living entity in every tick, making the server faster.
 
+### Sound Physics Remixin
+
+- Fixes short freezes every second and at every chunk border while playing. Only changed and new chunks are now copied for the sound effects instead of all chunks around the player.
+
 ### SquirrelTweaks
 
 - Keeps headlights and Clearview Glass from asking all mods for their data at every draw call, making every frame faster.
