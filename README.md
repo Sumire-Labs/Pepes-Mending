@@ -124,6 +124,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes Relays and wireless cards, which couldn't connect to each other.
 - Fixes 3D printers, which didn't take ink.
 - Fixes robots, transposers and databases reporting that they moved or found nothing although they did.
+- Fixes assemblers starting with parts that don't fit into the case.
 
 ### Planar Artifice
 

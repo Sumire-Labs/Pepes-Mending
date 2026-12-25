@@ -37,6 +37,7 @@
     "moreplanets.BlockAntiGravityOreMixin",
     "moreplanets.BlockCreepMixin",
     "oceanicexpanse.ItemBleakMixin",
+    "opencomputers.AssemblerMixin",
     "opencomputers.EarlyResultMixin",
     "opencomputers.RTreeMixin",
     "opencomputers.SuckResultMixin",
