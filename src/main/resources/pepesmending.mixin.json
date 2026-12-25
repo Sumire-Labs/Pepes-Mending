@@ -47,6 +47,7 @@
     "minecraft.CommandHandlerMixin",
     "minecraft.ServerWorldEventHandlerMixin",
     "minecraft.SoundEventAccessor",
+    "minecraft.WorldServerTicksMixin",
     "moreplanets.BeaconColorMixin",
     "moreplanets.BlockAntiGravityOreMixin",
     "moreplanets.BlockCreepMixin",
