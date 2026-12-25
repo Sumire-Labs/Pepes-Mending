@@ -43,6 +43,7 @@
     "mekanism.TileEntityRestrictedTickMixin",
     "mekceuaeupgrade.AERecipeProfileManagerMixin",
     "mekceuqio.QIOWorkbenchDeclarationsMixin",
+    "mekceuqio.RecipeScannerMixin",
     "minecraft.BlockPosMixin",
     "minecraft.CommandHandlerMixin",
     "minecraft.ServerWorldEventHandlerMixin",
