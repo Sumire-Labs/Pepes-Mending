@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.1] - 2026-12-25
+
+### Performance
+
+- **soundphysics**: Copy only changed and new chunks ([`e00ecb5`](https://github.com/Sumire-Labs/Pepes-Mending/commit/e00ecb5e5157819a0140354d472e2f8084af12d8))
+- **mekanism**: Check less often which pipes are in sight ([`31cec82`](https://github.com/Sumire-Labs/Pepes-Mending/commit/31cec8204adc2b7f74e17470467c6f4bfb686b50))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.0...0.1.1
+
+
 ## [0.1.0] - 2026-12-25
 
 ### Bug Fixes
