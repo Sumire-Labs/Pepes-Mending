@@ -36,6 +36,7 @@ dependencies {
     listOf(
         "ae2uel-wireless-universal-terminal-1196988:9097796", // 1.2.11
         "agricraft-refitted-1459246:8174029", // 2.18.0
+        "arcane-archives-legacy-1555749:8230996", // 0.2.2-beta
         "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
         "betternether-rotn-edition-468526:3655246", // 0.1.9.4
         "blood-magic-224791:2822288", // 2.4.3-105

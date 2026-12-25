@@ -67,6 +67,7 @@
     "valkyrienskies.WorldServerShipManagerMixin"
   ],
   "client": [
+    "arcanearchives.TintUtilsMixin",
     "buildcraft.ClientProxyMixin",
     "buildcraft.FluidHeatCategoryMixin",
     "buildcraft.GuideManagerMixin",

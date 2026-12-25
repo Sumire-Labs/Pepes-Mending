@@ -12,6 +12,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes missing seed and crop textures for Ars Magica 2's plants.
 
+### Arcane Archives
+
+- Fixes over a thousand errors in the log at every launch.
+
 ### Ars Magica 2
 
 - Fixes burnout never recovering after touching liquid essence at magic level 0, which kept draining hunger.
