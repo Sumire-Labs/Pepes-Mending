@@ -1,0 +1,18 @@
+{
+  "guns.shishkebabfire": {
+    "category": "player",
+    "sounds": [
+      "techguns:guns/shishkebab_swing_b",
+      "techguns:guns/shishkebab_swing_c"
+    ]
+  },
+  "guns.cyberdemonblasterreload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "techguns:guns/laser_pistol_reload",
+        "pitch": 1.2
+      }
+    ]
+  }
+}

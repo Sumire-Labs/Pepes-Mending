@@ -211,6 +211,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Techguns
 
 - Fixes a client crash when a chunk with a Turret, Dungeon Scanner, Dungeon Generator, or Upgrade Bench is sent again.
+- Fixes the missing reload sound of the Nether Blaster and two swinging sounds of the Shishkebap.
 
 ### TofuCraft Reload
 
