@@ -38,6 +38,7 @@ dependencies {
         "agricraft-refitted-1459246:8174029", // 2.18.0
         "arcane-archives-legacy-1555749:8230996", // 0.2.2-beta
         "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
+        "autoreglib-250363:2746011", // 1.3-32
         "betternether-rotn-edition-468526:3655246", // 0.1.9.4
         "blood-magic-224791:2822288", // 2.4.3-105
         "botania-ceu-1179448:9249272", // r1.10-377

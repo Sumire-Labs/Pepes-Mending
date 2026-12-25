@@ -186,6 +186,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes dungeons often reaching into chunks that are not generated yet, which slowed down exploring.
 - Fixes basalt, which couldn't be crafted from Biotite.
+- Fixes blocks made from two slabs, such as Chiseled Sandstone, Purpur Pillars and Item Racks, which turned back into the block of the slabs.
 
 ### Railcraft
 

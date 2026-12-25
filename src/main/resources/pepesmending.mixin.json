@@ -52,6 +52,7 @@
     "opencomputers.RTreeMixin",
     "opencomputers.SuckResultMixin",
     "planarartifice.BlockSmelterPAMixin",
+    "quark.SlabsToBlocksMixin",
     "quark.VariedDungeonsMixin",
     "railcraft.RailcraftContainerMixin",
     "randomthings.TileEntityGlobalChatDetectorMixin",
