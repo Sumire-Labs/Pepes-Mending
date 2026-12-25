@@ -41,8 +41,9 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
         return switch (patch) {
             case "bogosorter.RefillHandlerMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
             case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
-            // JourneyMap 5 does not have what this needs.
-            case "journeymap.MinecraftMixin" -> exists("journeymap/api/v2/client/ui/component/LayeredScreen.class");
+            // JourneyMap 5 does not have what these need.
+            case "journeymap.FileHandlerMixin", "journeymap.MinecraftMixin" ->
+                exists("journeymap/api/v2/client/ui/component/LayeredScreen.class");
             case "journeymap.ForgeClientHooksMixin" -> ModDiscoverer.isModPresent("codechickenlib");
             case "loliasm.ItemStackMixin" -> ModDiscoverer.isModPresent("loliasm");
             // OptiFine brings its own versions of these classes.

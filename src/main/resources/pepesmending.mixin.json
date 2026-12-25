@@ -117,6 +117,7 @@
     "forge.TexturePackProxyMixin",
     "galacticraft.ClientProxyCoreMixin",
     "hei.ConfigMixin",
+    "journeymap.FileHandlerMixin",
     "journeymap.ForgeClientHooksMixin",
     "journeymap.LayeredScreenAccessor",
     "journeymap.MinecraftMixin",
