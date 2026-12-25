@@ -34,6 +34,7 @@ dependencies {
 
     // Patched mods, and mods those patches call. Only needed to compile: patches for a missing mod are never applied.
     listOf(
+        "ae2uel-wireless-universal-terminal-1196988:9097796", // 1.2.11
         "agricraft-refitted-1459246:8174029", // 2.18.0
         "ars-magica-2-rekindled-1430906:9135086", // 1.6.6
         "betternether-rotn-edition-468526:3655246", // 0.1.9.4

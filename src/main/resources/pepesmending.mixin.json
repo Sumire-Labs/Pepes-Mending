@@ -7,6 +7,7 @@
   "refmap": "@{MIXIN_REFMAP}",
   "target": "@env(DEFAULT)",
   "mixins": [
+    "ae2wut.DynamicUniversalRecipeMixin",
     "agricraft.AgriPlantsMixin",
     "agricraft.AgriTextureAccessor",
     "arsmagica2.EntityBoundArrowMixin",

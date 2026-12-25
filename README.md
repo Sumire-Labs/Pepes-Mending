@@ -4,6 +4,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ## Patches
 
+### AE2UEL Wireless Universal Terminal
+
+- Fixes an error when adding a terminal to an empty universal terminal in a crafting grid.
+
 ### AgriCraft
 
 - Fixes missing seed and crop textures for Ars Magica 2's plants.
