@@ -38,6 +38,7 @@
     "moreplanets.BlockCreepMixin",
     "oceanicexpanse.ItemBleakMixin",
     "opencomputers.EarlyResultMixin",
+    "opencomputers.RTreeMixin",
     "opencomputers.SuckResultMixin",
     "planarartifice.BlockSmelterPAMixin",
     "railcraft.RailcraftContainerMixin",
