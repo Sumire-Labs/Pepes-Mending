@@ -69,12 +69,16 @@
     "techguns.BasicInventoryTileEntMixin",
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
+    "valkyrienskies.AnchoredMountMixin",
     "valkyrienskies.EntityDraggableInvoker",
+    "valkyrienskies.EntityMixin",
     "valkyrienskies.EventsCommonMixin",
     "valkyrienskies.ItemVSWrenchMixin",
+    "valkyrienskies.LevitationUtilMixin",
     "valkyrienskies.PhysXWorldBackendMixin",
-    "valkyrienskies.ValkyrienSkiesControlMixin",
+    "valkyrienskies.ShipCapabilitiesAccessor",
     "valkyrienskies.VSWorldPhysicsLoopMixin",
+    "valkyrienskies.ValkyrienSkiesControlMixin",
     "valkyrienskies.WorldServerShipManagerMixin"
   ],
   "client": [

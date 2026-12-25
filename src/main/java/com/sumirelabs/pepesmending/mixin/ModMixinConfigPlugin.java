@@ -11,6 +11,7 @@ import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
 import com.sumirelabs.pepesmending.valkyrienskies.ClientMethods;
 import com.sumirelabs.pepesmending.valkyrienskies.ControlKeys;
+import com.sumirelabs.pepesmending.valkyrienskies.FluidloggedCheck;
 
 import zone.rong.mixinbooter.service.ModDiscoverer;
 
@@ -46,6 +47,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
             case "loliasm.ItemStackMixin" -> ModDiscoverer.isModPresent("loliasm");
             // OptiFine brings its own TextureMap.
             case "minecraft.TextureMapMixin" -> !exists("optifine/OptiFineForgeTweaker.class");
+            case "valkyrienskies.EntityMixin" -> ModDiscoverer.isModPresent("valkyrienskies");
             case "vintagefix.SimpleTextureMixin" -> ModDiscoverer.isModPresent("vintagefix");
             default -> true;
         };
@@ -70,6 +72,8 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
     }
 
     @Override
-    public void postApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {}
+    public void postApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
+        if (mixinClassName.endsWith(".valkyrienskies.EntityMixin")) FluidloggedCheck.simplify(targetClass);
+    }
 
 }
