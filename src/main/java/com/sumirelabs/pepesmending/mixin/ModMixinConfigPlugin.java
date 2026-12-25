@@ -47,6 +47,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
             case "loliasm.ItemStackMixin" -> ModDiscoverer.isModPresent("loliasm");
             // OptiFine brings its own TextureMap.
             case "minecraft.TextureMapMixin" -> !exists("optifine/OptiFineForgeTweaker.class");
+            case "moreplanets.EventHooksCommonMixin" -> ModDiscoverer.isModPresent("moreplanets");
             case "valkyrienskies.EntityMixin", "valkyrienskies.WorldMixin" ->
                 ModDiscoverer.isModPresent("valkyrienskies");
             case "vintagefix.SimpleTextureMixin" -> ModDiscoverer.isModPresent("vintagefix");
