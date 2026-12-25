@@ -99,6 +99,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Restores small methods that only the client has but that mods also use on the server. This fixes items, mobs and commands of Ars Magica 2, Blood Magic, Botania Applie, CloudWorks, Compact Machines, Cyclic, Galacticraft, MFFS, Raids Backport and The One Probe on dedicated servers.
 - Fixes errors when completing commands of CoFH Core, CodeChickenLib, Galacticraft, MalisisCore and Mystcraft with Tab.
 - Fixes the server freezing with Valkyrien Skies when the position of an entity is broken.
+- Fixes sounds of Extra Biome Travels, Mutant Creatures and other mods that caused errors instead of playing on dedicated servers.
 
 ### More Planets
 

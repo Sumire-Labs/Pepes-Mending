@@ -31,6 +31,8 @@
     "mekceuqio.QIOWorkbenchDeclarationsMixin",
     "minecraft.BlockPosMixin",
     "minecraft.CommandHandlerMixin",
+    "minecraft.ServerWorldEventHandlerMixin",
+    "minecraft.SoundEventAccessor",
     "moreplanets.BeaconColorMixin",
     "moreplanets.BlockAntiGravityOreMixin",
     "moreplanets.BlockCreepMixin",
