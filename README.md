@@ -75,6 +75,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Halves the pause of the server when a dragon cave is generated.
 
+### IndustrialCraft 2
+
+- Fixes the Recycler's JEI/HEI page, which was empty.
+
 ### JourneyMap
 
 - Fixes log spam when mapping blocks that use CodeChickenLib models, such as Thermal Expansion machines.

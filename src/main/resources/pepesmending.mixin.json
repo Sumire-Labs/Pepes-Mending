@@ -24,6 +24,7 @@
     "forge.ChunkAccessor",
     "forge.CraftingHelperMixin",
     "forge.WorldMixin",
+    "ic2.ItemToolPainterMixin",
     "iceandfire.DragonCaveMixin",
     "loliasm.ItemStackMixin",
     "malisiscore.MultiBlockMixin",

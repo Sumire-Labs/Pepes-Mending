@@ -49,6 +49,7 @@ dependencies {
         "extra-utilities-225561:2678374", // 1.9.9
         "had-enough-items-557549:10161990", // 4.39.0
         "ice-and-fire-rotn-edition-457668:9640412", // 2.1.0
+        "industrial-craft-242638:3838713", // 2.8.222-ex112
         "inventory-bogosorter-632327:8231600", // 1.6.4
         "journeymap-32274:10140765", // 6.0.12
         "malisiscore-223896:2680892", // 6.5.1
