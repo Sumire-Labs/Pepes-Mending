@@ -45,6 +45,7 @@
     "railcraft.RailcraftContainerMixin",
     "randomthings.TileEntityGlobalChatDetectorMixin",
     "rftools.HeldModuleContainerMixin",
+    "slashblade.BlastEdgeMixin",
     "techguns.BasicInventoryTileEntMixin",
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",

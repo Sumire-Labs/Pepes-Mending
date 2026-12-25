@@ -145,6 +145,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### SlashBlade
 
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.
+- Keeps Blast Edge from checking the rain for every living entity in every tick, making the server faster.
 
 ### Techguns
 
