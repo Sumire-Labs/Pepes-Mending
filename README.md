@@ -135,6 +135,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### LoliASM
 
+- Compresses animated textures and those that mods make themselves once they are on the graphics card, freeing over 100 MB of memory on clients.
 - Fixes sudden disconnects when several players see the same item, such as a spell of Ars Magica 2. They happened with `delayItemStackCapabilityInit`, which is on by default.
 
 ### MalisisDoors
