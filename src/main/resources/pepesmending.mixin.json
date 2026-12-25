@@ -40,6 +40,7 @@
     "malisiscore.MultiBlockMixin",
     "malisisdoors.ForcefieldMixin",
     "malisisdoors.ForcefieldTileEntityMixin",
+    "mekanism.PacketDataRequestMixin",
     "mekanism.TaskExecutorMixin",
     "mekanism.TileEntityBasicBlockMixin",
     "mekanism.TileEntityContainerBlockMixin",
