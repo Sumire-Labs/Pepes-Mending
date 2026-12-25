@@ -36,6 +36,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### BuildCraft
 
 - Loads the pages of the guide book when it is first opened instead of at startup, making every launch faster.
+- Fixes the JEI/HEI recipes for heating water and cooling lava, which were missing.
 
 ### Cleanroom
 

@@ -67,6 +67,7 @@
   ],
   "client": [
     "buildcraft.ClientProxyMixin",
+    "buildcraft.FluidHeatCategoryMixin",
     "buildcraft.GuideManagerMixin",
     "dynaores.ClientProxyMixin",
     "dynaores.OreModelLoaderMixin",
