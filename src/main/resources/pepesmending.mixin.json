@@ -127,6 +127,8 @@
     "mekanism.MultiblockMachineClientProxyMixin",
     "mekeng.GasPartModelsMixin",
     "minecraft.MinecraftAccessor",
+    "minecraft.ParticleManagerMixin",
+    "minecraft.ParticleMixin",
     "minecraft.TextureMapMixin",
     "minecraft.TextureUtilMixin",
     "mystcraft.PageBuilderMixin",
@@ -135,6 +137,7 @@
     "slashblade.BladeSpecialRenderMixin",
     "stellarcore.ClasspathAssetIndexMixin",
     "stellarcore.DefaultResourcePackMixin",
+    "valkyrienskies.ShipParticleSpawnerInvoker",
     "vintagefix.DefaultPackAdapterMixin",
     "vintagefix.SimpleTextureMixin"
   ],
