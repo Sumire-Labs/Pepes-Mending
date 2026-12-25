@@ -93,6 +93,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Galacticraft
 
 - Fixes the advancements for oil, the refinery and rocket fuel, which were missing with BuildCraft.
+- Fixes the missing textures of double slabs when picking or looking at one.
 
 ### Had Enough Items
 
