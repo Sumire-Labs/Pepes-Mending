@@ -1,0 +1,254 @@
+# Minecraft
+entity.AreaEffectCloud.name=Area Effect Cloud
+entity.LeashKnot.name=Leash Knot
+entity.LlamaSpit.name=Llama Spit
+entity.MinecartCommandBlock.name=Minecart with Command Block
+entity.MinecartFurnace.name=Minecart with Furnace
+entity.MinecartRideable.name=Minecart
+entity.MinecartSpawner.name=Minecart with Spawner
+entity.MinecartTNT.name=Minecart with TNT
+entity.ShulkerBullet.name=Shulker Bullet
+entity.SpectralArrow.name=Spectral Arrow
+
+# Applied Energistics 2
+entity.EntityTinyTNTPrimed.name=Tiny TNT
+
+# Ars Magica 2
+entity.arsmagica2.bound_arrow.name=Bound Arrow
+entity.arsmagica2.rift_storage.name=Rift Storage
+entity.arsmagica2.shadow_helper.name=Shadow Helper
+entity.arsmagica2.shockwave.name=Shockwave
+entity.arsmagica2.thrown_rock.name=Thrown Rock
+entity.arsmagica2.thrown_sickle.name=Nature's Scythe
+entity.arsmagica2.whirlwind.name=Whirlwind
+entity.arsmagica2.winter_guardian_arm.name=Winter Guardian's Arm
+potion.arsmagica2:charm=Charmed
+
+# Astral Sorcery
+effect.as.spellplague=Spell Plague
+effect.as.timefreeze=Time Freeze
+
+# BetterNether
+tile.chest_of_drawers.name=Chest of Drawers
+
+# BiblioCraft
+tile.BiblioCraft:Clipboard.name=Clipboard
+tile.BiblioCraft:MarkerPole.name=Marker
+
+# Blood Magic
+entity.corrupted_chicken.name=Corrupted Chicken
+entity.corrupted_sheep.name=Corrupted Sheep
+entity.corrupted_spider.name=Corrupted Spider
+entity.corrupted_zombie.name=Corrupted Zombie
+entity.mimic.name=Mimic
+entity.sentient_arrow.name=Sentient Arrow
+entity.sentient_specter.name=Sentient Specter
+item.bloodmagic.alchemic_vial.base.name=Alchemic Vial
+
+# BuildCraft
+item.PipeRedstoneFluxSandstone.name=Sandstone Redstone Flux Pipe
+item.globOil.name=Glob of Oil
+item.volume_box.name=Volume Box
+tile.decorated.destroy.name=Destroy (Decoration)
+tile.decorated.leather.name=Leather (Decoration)
+tile.decorated.paper.name=Paper (Decoration)
+tile.replacerBlock.name=Replacer
+
+# Construct's Armory
+potion.superhotpotion=Superhot
+
+# Crimson Revelations
+entity.crimsonrevelations.primal_arrow.name=Primal Arrow
+
+# Cyclic
+entity.cyclicmagic.blazebolt.name=Dark Fireball
+entity.cyclicmagic.boomerang.name=Boomerang
+entity.cyclicmagic.frostbolt.name=Frost Bolt
+entity.cyclicmagic.slingshot_bullet.name=Pebble
+potion.stunned=Stunned
+
+# Extra Utilities 2
+death.attack.boomerang=%1$s was clobbered by %2$s
+entity.boomerang.name=Magical Boomerang
+
+# ExtraBotany
+extrabotany.potion.temptation=Temptation
+
+# Galacticraft
+entity.hanging_schematic.name=Schematic
+fluid.fuelgc=Fuel
+fluid.oilgc=Crude Oil
+tile.slab_gc_double.asteroids_slab.name=Dark Decoration Slab
+tile.slab_gc_double.mars_bricks_slab.name=Mars Dungeon Brick Slab
+tile.slab_gc_double.mars_slab.name=Mars Cobblestone Slab
+tile.slab_gc_double.moon_bricks_slab.name=Moon Dungeon Brick Slab
+tile.slab_gc_double.moon_slab.name=Moon Rock Slab
+tile.slab_gc_double.tin_slab_1.name=Tin Decoration Slab
+tile.slab_gc_double.tin_slab_2.name=Tin Decoration Slab
+
+# IC2
+entity.BoatCarbon.name=Carbon Fiber Canoe
+entity.BoatElectric.name=Electric Boat
+entity.BoatRubber.name=Rubber Dinghy
+entity.Itnt.name=Industrial TNT
+entity.MiningLaser.name=Mining Laser
+entity.Nuke.name=Nuke
+
+# IC2 Additions
+lingering_potion.effect.vodka_perepelka=Lingering Potion of Perepelka
+potion.effect.vodka_perepelka=Potion of Perepelka
+splash_potion.effect.vodka_perepelka=Splash Potion of Perepelka
+tipped_arrow.effect.vodka_perepelka=Arrow of Perepelka
+
+# Ice and Fire
+entity.amphitherearrow.name=Amphithere Arrow
+entity.ballista_arrow.name=Ballista Arrow
+entity.seaserpentarrow.name=Tide Arrow
+tile.iceandfire.cracked_dreadstone.name=Cracked Dreadstone
+
+# Kami Reborn
+entity.kami.thrown_awakened_ichorium_axe.name=Ichorium Axe of the Stormbreaker
+
+# LegendGear
+entity.legendgear.bomb.name=Bomb
+entity.legendgear.ender_bomb.name=Ender Bomb
+entity.legendgear.fire_bolt.name=Fire Bolt
+entity.legendgear.magic_boomerang.name=Magic Boomerang
+entity.legendgear.quake.name=Quake
+entity.legendgear.volatile_arrow.name=Volatile Arrow
+
+# McJtyLib
+tile.mcjtylib_ng.multipart.name=Multipart Block
+
+# Mekanism CE Unofficial
+entity.Balloon.name=Balloon
+entity.Flame.name=Flame
+entity.ObsidianTNT.name=Obsidian TNT
+fluid.bioethanol=Bioethanol
+
+# Mekanism Energistics
+item.mekeng:gas_p2p.name=P2P Tunnel - Gas
+
+# Mystcraft
+entity.myst.block.name=Falling Block
+entity.myst.book.name=Book
+entity.myst.meteor.name=Meteor
+
+# Natural Pledge
+entity.naturalpledge:sealArrow.name=Arrow of Ascension
+
+# Oceanic Expanse
+entity.oe.coconut.name=Coconut
+entity.oe.trident.name=Trident
+entity.oe.underwater_tnt.name=Underwater TNT
+
+# OpenBlocks
+entity.Block.name=Floating Block
+entity.openblocks.mounted_block.name=Mounted Block
+
+# OpenComputers
+robot.name=Robot
+
+# Quantum Things
+entity.fallingBlockSpecial.name=Falling Block
+entity.thrownWeatherEgg.name=Weather Egg
+
+# Quark
+entity.quark:arrow_ender.name=Ender Arrow
+entity.quark:arrow_explosive.name=Explosive Arrow
+entity.quark:arrow_torch.name=Torch Arrow
+entity.quark:gravisand.name=Gravisand
+entity.quark:leash_knot.name=Leash Knot
+
+# Railcraft
+entity.cart_basic.name=Minecart
+entity.cart_bed.name=Bed Cart
+entity.cart_command_block.name=Command Block Cart
+entity.cart_furnace.name=Furnace Cart
+entity.cart_spawner.name=Spawner Cart
+tile.railcraft.ore.magic.name=Firestone Ore
+
+# SlashBlade
+entity.BladeStand.name=BladeStand
+entity.GrimGrip.name=Grim Grip
+entity.GrimGripKey.name=Grim Grip Key
+entity.LumberManager.name=Tree Felling
+item.custom_dios.name=Dios
+
+# Techguns
+entity.AdvancedBulletProjectile.name=Advanced Bullet
+entity.BioGunProjectile.name=Biogun Shot
+entity.BlasterProjectile.name=Blaster Bolt
+entity.ChainsawProjectile.name=Chainsaw
+entity.CyberdemonBlasterProjectile.name=Cyberdemon Blaster Bolt
+entity.DeatomizerProjectile.name=Deatomizer Shot
+entity.FlamethrowerProjectile.name=Flamethrower
+entity.FragGrenadeProjectile.name=Frag Grenade
+entity.GaussProjectile.name=Gauss Rifle Slug
+entity.GenericProjectile.name=Bullet
+entity.GenericProjectileExplosive.name=Explosive Bullet
+entity.GenericProjectileIncendiary.name=Incendiary Bullet
+entity.Grenade40mmProjectile.name=40mm Grenade
+entity.GrenadeProjectile.name=Grenade
+entity.GuidedMissileProjectile.name=Guided Missile
+entity.GuidedMissileProjectileHV.name=Guided Missile (High Velocity)
+entity.LaserProjectile.name=Laser
+entity.NDRProjectile.name=Nuclear Death Ray
+entity.PowerHammerProjectile.name=Power Hammer
+entity.RocketProjectile.name=Rocket
+entity.RocketProjectileHV.name=Rocket (High Velocity)
+entity.RocketProjectileNuke.name=Rocket (Tactical Nuke)
+entity.SonicShotgunProjectile.name=Sonic Rifle
+entity.StoneBulletProjectile.name=Stone Bullet
+entity.TFGProjectile.name=TFG 10K
+entity.TeslaProjectile.name=Tesla Gun
+item.techguns.nethercharge_empty.name=Nether Charge (Empty)
+tile.techguns.bunkerdoor.name=Bunker Door
+tile.techguns.door3x3.name=Techdoor
+tile.techguns.double_slab_concrete.name=Reinforced Concrete Double Slab
+tile.techguns.double_slab_concrete_alt.name=Reinforced Concrete Double Slab (Pipes)
+tile.techguns.double_slab_metal.name=Metal Double Slab
+tile.techguns.double_slab_metal_alt.name=Futuristic Container Double Slab
+tile.techguns.double_slab_nethermetal.name=Nether Metal Double Slab
+tile.techguns.double_slab_nethermetal_alt.name=Nether Metal Double Slab
+
+# Test Dummy
+entity.Dummy.name=Test Dummy
+
+# Tinkers' Antique
+entity.Fancy Item Frame.name=Fancy Item Frame
+fluid.tconstruct.greenslime=Liquid Green Slime
+fluid.tconstruct.venom=Venom
+item.tconstruct.clay_cast.blank=Blank Clay Cast
+potion.dot=Bleeding
+potion.enderference=Enderference
+potion.insatiable=Insatiable
+potion.magnetic=Magnetic
+potion.momentum=Momentum
+potion.splinter=Splinter
+
+# TofuCraft Reload
+entity.tofucraft.FallTofu.name=Falling Tofu
+entity.tofucraft.TippedChingerArrow.name=TofuChinger ToothArrow
+entity.tofucraft.ZundaArrow.name=Zunda Arrow
+
+# Twilight Forest
+entity.twilightforest.chain_block.name=Block and Chain
+entity.twilightforest.cube_of_annihilation.name=Cube of Annihilation
+entity.twilightforest.falling_ice.name=Falling Ice
+entity.twilightforest.hydra_mortar.name=Hydra Mortar
+entity.twilightforest.ice_arrow.name=Ice Arrow
+entity.twilightforest.ice_snowball.name=Ice Snowball
+entity.twilightforest.lich_bolt.name=Lich Bolt
+entity.twilightforest.lich_bomb.name=Lich Bomb
+entity.twilightforest.moonworm_shot.name=Moonworm
+entity.twilightforest.nature_bolt.name=Nature Bolt
+entity.twilightforest.seeker_arrow.name=Seeker Arrow
+entity.twilightforest.slider.name=Slide Trap
+entity.twilightforest.slime_blob.name=Slime Blob
+entity.twilightforest.thrown_wep.name=Thrown Weapon
+entity.twilightforest.tome_bolt.name=Tome Bolt
+entity.twilightforest.wand_bolt.name=Twilight Wand Bolt
+
+# Valkyrien Skies (Rifted Valkyrium)
+entity.fall_up_block_entity.name=Block Falling Up

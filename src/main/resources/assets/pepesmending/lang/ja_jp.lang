@@ -1,0 +1,254 @@
+# Minecraft
+entity.AreaEffectCloud.name=エリアエフェクトクラウド
+entity.LeashKnot.name=リードの結び目
+entity.LlamaSpit.name=ラマの唾
+entity.MinecartCommandBlock.name=コマンドブロック付きトロッコ
+entity.MinecartFurnace.name=かまど付きトロッコ
+entity.MinecartRideable.name=トロッコ
+entity.MinecartSpawner.name=スポナー付きトロッコ
+entity.MinecartTNT.name=TNT 付きトロッコ
+entity.ShulkerBullet.name=シュルカーの弾
+entity.SpectralArrow.name=光の矢
+
+# Applied Energistics 2
+entity.EntityTinyTNTPrimed.name=極小TNT
+
+# Ars Magica 2
+entity.arsmagica2.bound_arrow.name=結合した矢
+entity.arsmagica2.rift_storage.name=裂け目
+entity.arsmagica2.shadow_helper.name=影の助手
+entity.arsmagica2.shockwave.name=衝撃波
+entity.arsmagica2.thrown_rock.name=投げられた岩
+entity.arsmagica2.thrown_sickle.name=自然のガーディアンの鎌
+entity.arsmagica2.whirlwind.name=旋風
+entity.arsmagica2.winter_guardian_arm.name=冬の守護者の腕
+potion.arsmagica2:charm=魅了
+
+# Astral Sorcery
+effect.as.spellplague=呪文荒廃
+effect.as.timefreeze=時間停止
+
+# BetterNether
+tile.chest_of_drawers.name=タンス
+
+# BiblioCraft
+tile.BiblioCraft:Clipboard.name=クリップボード
+tile.BiblioCraft:MarkerPole.name=マーカー
+
+# Blood Magic
+entity.corrupted_chicken.name=堕落したニワトリ
+entity.corrupted_sheep.name=堕落したヒツジ
+entity.corrupted_spider.name=堕落したクモ
+entity.corrupted_zombie.name=堕落したゾンビ
+entity.mimic.name=ミミック
+entity.sentient_arrow.name=理力の矢
+entity.sentient_specter.name=理力の霊魂
+item.bloodmagic.alchemic_vial.base.name=錬金の小瓶
+
+# BuildCraft
+item.PipeRedstoneFluxSandstone.name=砂岩のレッドストーンフラックスパイプ
+item.globOil.name=原油の塊
+item.volume_box.name=ボリュームボックス
+tile.decorated.destroy.name=破壊 (装飾)
+tile.decorated.leather.name=革 (装飾)
+tile.decorated.paper.name=紙 (装飾)
+tile.replacerBlock.name=リプレーサー
+
+# Construct's Armory
+potion.superhotpotion=スーパーホット
+
+# Crimson Revelations
+entity.crimsonrevelations.primal_arrow.name=根源の矢
+
+# Cyclic
+entity.cyclicmagic.blazebolt.name=ダークファイヤー
+entity.cyclicmagic.boomerang.name=ブーメラン
+entity.cyclicmagic.frostbolt.name=フロストボルト
+entity.cyclicmagic.slingshot_bullet.name=小石
+potion.stunned=スタン
+
+# Extra Utilities 2
+death.attack.boomerang=%1$s は %2$s に叩きのめされた
+entity.boomerang.name=魔法のブーメラン
+
+# ExtraBotany
+extrabotany.potion.temptation=誘惑
+
+# Galacticraft
+entity.hanging_schematic.name=設計図
+fluid.fuelgc=燃料
+fluid.oilgc=原油
+tile.slab_gc_double.asteroids_slab.name=ダーク装飾ハーフブロック
+tile.slab_gc_double.mars_bricks_slab.name=火星ダンジョンのレンガのハーフブロック
+tile.slab_gc_double.mars_slab.name=火星の丸石のハーフブロック
+tile.slab_gc_double.moon_bricks_slab.name=月ダンジョンのハーフブロックレンガ
+tile.slab_gc_double.moon_slab.name=月の石のハーフブロック
+tile.slab_gc_double.tin_slab_1.name=スズ装飾ハーフブロック
+tile.slab_gc_double.tin_slab_2.name=スズ装飾ハーフブロック
+
+# IC2
+entity.BoatCarbon.name=カーボンカヌー
+entity.BoatElectric.name=電動ボート
+entity.BoatRubber.name=ゴムボート
+entity.Itnt.name=工業用TNT
+entity.MiningLaser.name=採掘用レーザー
+entity.Nuke.name=核爆弾
+
+# IC2 Additions
+lingering_potion.effect.vodka_perepelka=ペレペルカの残留ポーション
+potion.effect.vodka_perepelka=ペレペルカのポーション
+splash_potion.effect.vodka_perepelka=ペレペルカのスプラッシュポーション
+tipped_arrow.effect.vodka_perepelka=ペレペルカの矢
+
+# Ice and Fire
+entity.amphitherearrow.name=アンピプテラの矢
+entity.ballista_arrow.name=バリスタの矢
+entity.seaserpentarrow.name=汐の矢
+tile.iceandfire.cracked_dreadstone.name=ひび割れたドレッドストーン
+
+# Kami Reborn
+entity.kami.thrown_awakened_ichorium_axe.name=ストームブレイカーのイコリウムの斧
+
+# LegendGear
+entity.legendgear.bomb.name=爆弾
+entity.legendgear.ender_bomb.name=エンダーの爆弾
+entity.legendgear.fire_bolt.name=火炎弾
+entity.legendgear.magic_boomerang.name=魔法のブーメラン
+entity.legendgear.quake.name=地震
+entity.legendgear.volatile_arrow.name=不安定な矢
+
+# McJtyLib
+tile.mcjtylib_ng.multipart.name=マルチパートブロック
+
+# Mekanism CE Unofficial
+entity.Balloon.name=風船
+entity.Flame.name=炎
+entity.ObsidianTNT.name=黒曜石TNT
+fluid.bioethanol=バイオエタノール
+
+# Mekanism Energistics
+item.mekeng:gas_p2p.name=P2Pトンネル - ガス
+
+# Mystcraft
+entity.myst.block.name=落下中のブロック
+entity.myst.book.name=本
+entity.myst.meteor.name=隕石
+
+# Natural Pledge
+entity.naturalpledge:sealArrow.name=昇天の矢
+
+# Oceanic Expanse
+entity.oe.coconut.name=ココナッツ
+entity.oe.trident.name=トライデント
+entity.oe.underwater_tnt.name=水中TNT
+
+# OpenBlocks
+entity.Block.name=浮いているブロック
+entity.openblocks.mounted_block.name=吊り下げられたブロック
+
+# OpenComputers
+robot.name=ロボット
+
+# Quantum Things
+entity.fallingBlockSpecial.name=落下中のブロック
+entity.thrownWeatherEgg.name=天気の卵
+
+# Quark
+entity.quark:arrow_ender.name=エンダーアロー
+entity.quark:arrow_explosive.name=爆発矢
+entity.quark:arrow_torch.name=松明の矢
+entity.quark:gravisand.name=グラビサンド
+entity.quark:leash_knot.name=リードの結び目
+
+# Railcraft
+entity.cart_basic.name=マインカート
+entity.cart_bed.name=ベッド付きカート
+entity.cart_command_block.name=コマンドブロックカート
+entity.cart_furnace.name=かまど付きカート
+entity.cart_spawner.name=スポナーカート
+tile.railcraft.ore.magic.name=ファイアストーン鉱石
+
+# SlashBlade
+entity.BladeStand.name=刀掛台
+entity.GrimGrip.name=グリムグリップ
+entity.GrimGripKey.name=グリムグリップの鍵
+entity.LumberManager.name=伐採
+item.custom_dios.name=ディオス
+
+# Techguns
+entity.AdvancedBulletProjectile.name=強化弾
+entity.BioGunProjectile.name=バイオガンの弾
+entity.BlasterProjectile.name=ブラスターの弾
+entity.ChainsawProjectile.name=チェーンソー
+entity.CyberdemonBlasterProjectile.name=サイバーデーモンのブラスターの弾
+entity.DeatomizerProjectile.name=ディアトマイザーの弾
+entity.FlamethrowerProjectile.name=火炎放射器
+entity.FragGrenadeProjectile.name=破片手榴弾
+entity.GaussProjectile.name=ガウスライフルの弾
+entity.GenericProjectile.name=弾丸
+entity.GenericProjectileExplosive.name=炸裂弾
+entity.GenericProjectileIncendiary.name=焼夷弾
+entity.Grenade40mmProjectile.name=40mmグレネード
+entity.GrenadeProjectile.name=グレネード
+entity.GuidedMissileProjectile.name=誘導ミサイル
+entity.GuidedMissileProjectileHV.name=誘導ミサイル (高速)
+entity.LaserProjectile.name=レーザー
+entity.NDRProjectile.name=ニュークリアデスレイ
+entity.PowerHammerProjectile.name=パワーハンマー
+entity.RocketProjectile.name=ロケット弾
+entity.RocketProjectileHV.name=ロケット弾 (高速)
+entity.RocketProjectileNuke.name=ロケット弾 (戦術核)
+entity.SonicShotgunProjectile.name=ソニックライフル
+entity.StoneBulletProjectile.name=石の弾丸
+entity.TFGProjectile.name=TFG 10K
+entity.TeslaProjectile.name=テスラガン
+item.techguns.nethercharge_empty.name=ネザーチャージ (空)
+tile.techguns.bunkerdoor.name=バンカードア
+tile.techguns.door3x3.name=テックドア
+tile.techguns.double_slab_concrete.name=強化コンクリートの二重ハーフブロック
+tile.techguns.double_slab_concrete_alt.name=強化コンクリートの二重ハーフブロック (パイプ)
+tile.techguns.double_slab_metal.name=金属の二重ハーフブロック
+tile.techguns.double_slab_metal_alt.name=未来的なコンテナの二重ハーフブロック
+tile.techguns.double_slab_nethermetal.name=ネザーメタルの二重ハーフブロック
+tile.techguns.double_slab_nethermetal_alt.name=ネザーメタルの二重ハーフブロック
+
+# Test Dummy
+entity.Dummy.name=テストダミー
+
+# Tinkers' Antique
+entity.Fancy Item Frame.name=高級な額縁
+fluid.tconstruct.greenslime=溶けた緑スライム
+fluid.tconstruct.venom=毒
+item.tconstruct.clay_cast.blank=未加工の粘土鋳型
+potion.dot=出血
+potion.enderference=対エンダー
+potion.insatiable=貪欲
+potion.magnetic=磁力
+potion.momentum=推進性
+potion.splinter=裂片
+
+# TofuCraft Reload
+entity.tofucraft.FallTofu.name=落下中の豆腐
+entity.tofucraft.TippedChingerArrow.name=豆腐の捕食獣の歯の矢
+entity.tofucraft.ZundaArrow.name=ずんだアロー
+
+# Twilight Forest
+entity.twilightforest.chain_block.name=鎖つきの鉄球
+entity.twilightforest.cube_of_annihilation.name=抹消のキューブ
+entity.twilightforest.falling_ice.name=落下中の氷
+entity.twilightforest.hydra_mortar.name=ヒドラの迫撃弾
+entity.twilightforest.ice_arrow.name=氷の矢
+entity.twilightforest.ice_snowball.name=氷の雪玉
+entity.twilightforest.lich_bolt.name=リッチの魔弾
+entity.twilightforest.lich_bomb.name=リッチの魔法爆弾
+entity.twilightforest.moonworm_shot.name=月光虫
+entity.twilightforest.nature_bolt.name=自然の魔弾
+entity.twilightforest.seeker_arrow.name=シーカーアロー
+entity.twilightforest.slider.name=滑る床の罠
+entity.twilightforest.slime_blob.name=スライムの塊
+entity.twilightforest.thrown_wep.name=投げられた武器
+entity.twilightforest.tome_bolt.name=魔導書の魔弾
+entity.twilightforest.wand_bolt.name=トワイライトの魔弾
+
+# Valkyrien Skies (Rifted Valkyrium)
+entity.fall_up_block_entity.name=上へ落下中のブロック

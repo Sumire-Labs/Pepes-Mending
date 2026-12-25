@@ -133,6 +133,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes errors when completing commands of CoFH Core, CodeChickenLib, Galacticraft, MalisisCore and Mystcraft with Tab.
 - Fixes the server freezing with Valkyrien Skies when the position of an entity is broken.
 - Fixes sounds of Extra Biome Travels, Mutant Creatures and other mods that caused errors instead of playing on dedicated servers.
+- Fixes 181 names from Minecraft and 36 mods that showed up as raw text such as `entity.BladeStand.name`, in English and Japanese.
 
 ### More MekaSuit Modules
 
