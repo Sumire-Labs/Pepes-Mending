@@ -117,6 +117,8 @@
     "journeymap.ForgeClientHooksMixin",
     "journeymap.LayeredScreenAccessor",
     "journeymap.MinecraftMixin",
+    "mekanism.ModelLargeSolarNeutronActivatorMixin",
+    "mekanism.MultiblockMachineClientProxyMixin",
     "mekeng.GasPartModelsMixin",
     "minecraft.MinecraftAccessor",
     "minecraft.TextureMapMixin",
