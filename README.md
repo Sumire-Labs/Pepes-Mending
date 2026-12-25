@@ -39,8 +39,8 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Cleanroom
 
-- Speeds up loading classes, making every launch faster. Cleanroom looked for each class in one mod after another and searched all of them for obfuscated names, which mods never contain.
-- Keeps Galacticraft, Fluidlogged API and OpenComputers from reading every class while the game loads, making every launch faster. They only change a few of them.
+- Speeds up finding and loading mod classes, making every launch faster.
+- Keeps Galacticraft, Fluidlogged API and OpenComputers from needlessly reading thousands of classes at startup, making every launch faster.
 
 ### CoFH Core
 
@@ -64,11 +64,11 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Forge
 
-- Keeps mod files open while the game loads. Forge, BuildCraft and other mods opened every one of them again for each search, so every launch is faster now.
+- Keeps mod files open while the game loads instead of opening them again and again, making every launch faster.
 
 ### Had Enough Items
 
-- Always starts HEI in the background, so the main menu shows sooner. HEI has an option for this, but it is off by default.
+- Always starts HEI in the background, so the main menu shows sooner.
 
 ### JourneyMap
 
@@ -85,7 +85,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Mekanism CE Unofficial
 
-- Speeds up how QIO Processing converts the crafting recipes at startup, making every launch faster.
+- Speeds up loading QIO Processing's recipes at startup, making every launch faster.
 - Fixes machines duplicating the items they eject.
 
 ### MekanismCEu AE Upgrade
@@ -94,7 +94,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Minecraft
 
-- Uploads the block and item textures to the graphics card in large pieces instead of one by one, making every launch and resource reload faster. Turned off when OptiFine is installed.
+- Speeds up sending block and item textures to the graphics card, making every launch and resource reload faster. Turned off when OptiFine is installed.
 - Restores small methods that only the client has but that mods also use on the server. This fixes items, mobs and commands of Ars Magica 2, Blood Magic, Botania Applie, CloudWorks, Compact Machines, Cyclic, Galacticraft, MFFS, Raids Backport and The One Probe on dedicated servers.
 - Fixes errors when completing commands of CoFH Core, CodeChickenLib, Galacticraft, MalisisCore and Mystcraft with Tab.
 - Fixes the server freezing with Valkyrien Skies when the position of an entity is broken.
