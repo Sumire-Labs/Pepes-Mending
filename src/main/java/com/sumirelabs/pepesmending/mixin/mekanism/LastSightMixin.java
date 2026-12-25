@@ -5,11 +5,12 @@ import org.spongepowered.asm.mixin.Unique;
 
 import com.sumirelabs.pepesmending.mekanism.LastSight;
 
+import mekanism.common.tile.multiblock.TileEntityThermalEvaporationController;
 import mekanism.common.tile.transmitter.TileEntityTransmitter;
 
-/** Keeps what {@link RenderTransmitterBaseMixin} found out. */
-@Mixin(value = TileEntityTransmitter.class, remap = false)
-public abstract class TileEntityTransmitterMixin implements LastSight {
+/** Keeps what {@link RenderTransmitterBaseMixin} and {@link TileEntityThermalEvaporationControllerMixin} found out. */
+@Mixin(value = { TileEntityTransmitter.class, TileEntityThermalEvaporationController.class }, remap = false)
+public abstract class LastSightMixin implements LastSight {
 
     @Unique private static final long pepesmending$KEPT_NANOS = 100_000_000;
 
