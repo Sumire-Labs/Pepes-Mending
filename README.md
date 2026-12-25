@@ -69,6 +69,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Lists the items of the recipe for hollow facades when the guide book is first opened instead of at startup, freeing about 90 MB of memory.
 - Fixes the JEI/HEI recipes for heating water and cooling lava, which were missing.
 
+### Celeritas
+
+- Speeds up finding the entities to draw, making every frame faster.
+
 ### Cleanroom
 
 - Speeds up finding and loading mod classes, making every launch faster.

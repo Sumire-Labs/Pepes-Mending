@@ -110,6 +110,7 @@
     "buildcraft.ClientProxyMixin",
     "buildcraft.FluidHeatCategoryMixin",
     "buildcraft.GuideManagerMixin",
+    "celeritas.EntityGathererMixin",
     "codechickenlib.CCBlockStateLoaderMixin",
     "dynaores.ClientProxyMixin",
     "dynaores.OreModelLoaderMixin",
