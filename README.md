@@ -14,6 +14,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### Aoyama's Modern Font
 
+- Speeds up drawing text.
 - Fixes short freezes when characters, above all Japanese ones, show up for the first time.
 
 ### Aqua Acrobatics

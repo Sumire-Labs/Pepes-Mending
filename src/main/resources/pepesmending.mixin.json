@@ -133,6 +133,7 @@
     "minecraft.TextureUtilMixin",
     "modernfont.GlyphAtlasMixin",
     "modernfont.GlyphAtlasTextureMixin",
+    "modernfont.ModernFontRendererMixin",
     "mystcraft.PageBuilderMixin",
     "mystcraft.PageSpriteMixin",
     "oceanapi.OceanAPIConfigMixin",
