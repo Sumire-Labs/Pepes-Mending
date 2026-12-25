@@ -125,6 +125,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Speeds up loading QIO Processing's recipes at startup, making every launch faster.
 - Fixes machines duplicating the items they eject.
+- Fixes the missing sounds of several machines and factories, such as the Organic Farm Factories and the CNC Rolling Machine.
 
 ### MekanismCEu AE Upgrade
 
