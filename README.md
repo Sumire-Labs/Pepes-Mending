@@ -25,6 +25,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes burnout never recovering after touching liquid essence at magic level 0, which kept draining hunger.
 - Fixes the Bound Bow, which couldn't shoot.
 
+### Astral Sorcery
+
+- Keeps textures from being loaded twice at startup, making every launch faster.
+
 ### Baubley Heart Canisters
 
 - Fixes the advancements from the Green Heart on, which were missing.
