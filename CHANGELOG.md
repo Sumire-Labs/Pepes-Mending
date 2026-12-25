@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.2] - 2026-12-25
+
+### Bug Fixes
+
+- **mekanism**: Show placed machines to players without access ([`104932e`](https://github.com/Sumire-Labs/Pepes-Mending/commit/104932e76887aa6703995c92666b6eceb57716d9))
+- **carryon**: Keep players from carrying away others' machines ([`27f6408`](https://github.com/Sumire-Labs/Pepes-Mending/commit/27f64085676b0cf66f19ff463e4e76961fe3abe2))
+
+### Performance
+
+- **mekanism**: Check less often which evaporation plants are in sight ([`fa1ae27`](https://github.com/Sumire-Labs/Pepes-Mending/commit/fa1ae2788f3fb9f7317b2d61e0d7be9f09be631d))
+- **mekanism**: Draw the contents of pipes faster ([`94d2ab4`](https://github.com/Sumire-Labs/Pepes-Mending/commit/94d2ab453fedbbfb2123a359987a7968bb1452e7))
+- **riftlib**: Skip parts of chunks without animated blocks ([`429f508`](https://github.com/Sumire-Labs/Pepes-Mending/commit/429f5088d9662aa2c3955553402b7de83ecf92d0))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.1...0.1.2
+
+
 ## [0.1.1] - 2026-12-25
 
 ### Performance
