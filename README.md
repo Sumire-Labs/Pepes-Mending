@@ -65,6 +65,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Forge
 
 - Keeps mod files open while the game loads instead of opening them again and again, making every launch faster.
+- Fixes blocks at the edge of a newly generated chunk causing the next chunk to be generated as well.
 
 ### Had Enough Items
 
