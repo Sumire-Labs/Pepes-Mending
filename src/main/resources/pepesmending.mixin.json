@@ -20,6 +20,7 @@
     "botanicadds.IngredientAnythingMixin",
     "buildcraft.ScriptableRegistryMixin",
     "cofhcore.ContainerCoreMixin",
+    "crossbows.ItemCrossbowMixin",
     "cyclic.ItemPistonWandMixin",
     "expandedevents.ContainerEnchantmentMixin",
     "extrautils2.BlockCreativeHarvestMixin",

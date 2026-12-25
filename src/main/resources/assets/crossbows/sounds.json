@@ -1,0 +1,32 @@
+{
+  "item.crossbow.quick_charge_1": {
+    "subtitle": "subtitles.crossbows.item.crossbow.charge",
+    "sounds": [
+      "crossbows:item/crossbow/quick_charge/quick1_1",
+      "crossbows:item/crossbow/quick_charge/quick1_2",
+      "crossbows:item/crossbow/quick_charge/quick1_3"
+    ]
+  },
+  "item.crossbow.quick_charge_2": {
+    "subtitle": "subtitles.crossbows.item.crossbow.charge",
+    "sounds": [
+      "crossbows:item/crossbow/quick_charge/quick2_1",
+      "crossbows:item/crossbow/quick_charge/quick2_2",
+      "crossbows:item/crossbow/quick_charge/quick2_3"
+    ]
+  },
+  "item.crossbow.quick_charge_3": {
+    "subtitle": "subtitles.crossbows.item.crossbow.charge",
+    "sounds": [
+      "crossbows:item/crossbow/quick_charge/quick3_1",
+      "crossbows:item/crossbow/quick_charge/quick3_2",
+      "crossbows:item/crossbow/quick_charge/quick3_3"
+    ]
+  },
+  "item.crossbow.shoot": {
+    "subtitle": "subtitles.crossbows.item.crossbow.shoot",
+    "sounds": [
+      "crossbows:item/crossbow/shoot1"
+    ]
+  }
+}

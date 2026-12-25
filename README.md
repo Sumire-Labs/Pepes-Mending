@@ -64,6 +64,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a crash when shift-clicking in the windows of Thermal Expansion's Terrain Smasher and Acquisition Apparatus.
 
+### Crossbows Backport
+
+- Fixes the missing loading sounds of crossbows with Quick Charge and one of the shooting sounds.
+
 ### Cyclic
 
 - Fixes the Piston Scepter filling the server's log with errors.
