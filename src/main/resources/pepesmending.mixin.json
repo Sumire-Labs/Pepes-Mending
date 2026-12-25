@@ -104,6 +104,7 @@
     "buildcraft.ClientProxyMixin",
     "buildcraft.FluidHeatCategoryMixin",
     "buildcraft.GuideManagerMixin",
+    "codechickenlib.CCBlockStateLoaderMixin",
     "dynaores.ClientProxyMixin",
     "dynaores.OreModelLoaderMixin",
     "galacticraft.ClientProxyCoreMixin",
