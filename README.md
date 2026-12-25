@@ -181,6 +181,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes robots, transposers and databases reporting that they moved or found nothing although they did.
 - Fixes assemblers starting with parts that don't fit into the case.
 
+### Pam's BreadCraft
+
+- Fixes the missing textures of the Honey Cinnamon Cake after eating a slice.
+
 ### Pam's HarvestCraft
 
 - Fixes seven recipes that couldn't be crafted, such as Lychee Tea, Garlic Steak and slicing a BBQ Chicken Pizza.
