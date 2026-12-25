@@ -80,6 +80,8 @@
     "valkyrienskies.ShipCapabilitiesAccessor",
     "valkyrienskies.VSWorldPhysicsLoopMixin",
     "valkyrienskies.ValkyrienSkiesControlMixin",
+    "valkyrienskies.ValkyrienUtilsMixin",
+    "valkyrienskies.WorldMixin",
     "valkyrienskies.WorldServerShipManagerMixin"
   ],
   "client": [

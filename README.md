@@ -249,6 +249,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes an error when switching the mode of the VS Wrench on dedicated servers.
 - Fixes players being disconnected when they use the controls or a wire on a dedicated server. The server and all players need this mod for that.
 - Skips physics and the search for ships in dimensions without ships, making the server faster.
+- Remembers whether a world can have ships instead of comparing names for every block that is looked up, making both sides faster.
 
 ### VintageFix
 
