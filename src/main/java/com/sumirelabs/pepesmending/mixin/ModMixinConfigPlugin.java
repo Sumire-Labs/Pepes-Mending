@@ -49,6 +49,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
             case "minecraft.TextureMapMixin" -> !exists("optifine/OptiFineForgeTweaker.class");
             case "moreplanets.EventHooksCommonMixin" -> ModDiscoverer.isModPresent("moreplanets");
             case "roughlyenoughids.BlockStateContainerMixin" -> ModDiscoverer.isModPresent("jeid");
+            case "stellarcore.DefaultResourcePackMixin" -> ModDiscoverer.isModPresent("stellar_core");
             case "thaumicaugmentation.ChunkMixin" -> ModDiscoverer.isModPresent("thaumicaugmentation");
             case "valkyrienskies.EntityMixin", "valkyrienskies.WorldMixin" ->
                 ModDiscoverer.isModPresent("valkyrienskies");

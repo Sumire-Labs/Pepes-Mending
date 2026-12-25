@@ -253,6 +253,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ### StellarCore
 
+- Speeds up looking for missing textures with `ResourceExistStateCache`, making every launch and resource reload faster.
 - Fixes numbers in saved data that are almost whole, such as a height of 63.99999999999999, being cut off to the next lower one.
 
 ### Techguns

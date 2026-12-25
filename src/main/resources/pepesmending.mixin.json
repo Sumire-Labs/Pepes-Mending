@@ -126,6 +126,8 @@
     "mystcraft.PageSpriteMixin",
     "oceanapi.OceanAPIConfigMixin",
     "slashblade.BladeSpecialRenderMixin",
+    "stellarcore.ClasspathAssetIndexMixin",
+    "stellarcore.DefaultResourcePackMixin",
     "vintagefix.SimpleTextureMixin"
   ],
   "server": [
