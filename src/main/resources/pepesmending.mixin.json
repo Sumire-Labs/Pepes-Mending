@@ -68,6 +68,8 @@
     "slashblade.BlastEdgeMixin",
     "stellarcore.NBTTagPrimitivePoolMixin",
     "techguns.BasicInventoryTileEntMixin",
+    "thaumicaugmentation.ChunkMixin",
+    "thaumicaugmentation.WardEventHandlerMixin",
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
     "valkyrienskies.AnchoredMountMixin",

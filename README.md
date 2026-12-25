@@ -237,6 +237,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes a client crash when a chunk with a Turret, Dungeon Scanner, Dungeon Generator, or Upgrade Bench is sent again.
 - Fixes the missing reload sound of the Nether Blaster and two swinging sounds of the Shishkebap.
 
+### Thaumic Augmentation
+
+- Speeds up looking for warded blocks among all blocks that wait for an update, making the server faster while many liquids flow.
+
 ### TofuCraft Reload
 
 - Fixes a crash when shift-clicking in the Salt Furnace.
