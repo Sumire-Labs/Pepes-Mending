@@ -160,6 +160,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes the Automatic Extinguish, Knockback Control, Execution and Percentage Damage Limit Unit, which couldn't be crafted.
 
+### More Mystcraft
+
+- Speeds up shaping the islands of ages, which also happens at startup, making every launch faster.
+
 ### More Planets
 
 - Fixes a server crash when a beacon shines through tinted glass or Glowing Hardened Ice.
