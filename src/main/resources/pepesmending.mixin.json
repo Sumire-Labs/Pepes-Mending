@@ -83,6 +83,7 @@
     "journeymap.LayeredScreenAccessor",
     "journeymap.MinecraftMixin",
     "mekeng.GasPartModelsMixin",
+    "minecraft.MinecraftAccessor",
     "minecraft.TextureMapMixin",
     "mystcraft.PageBuilderMixin",
     "mystcraft.PageSpriteMixin",
