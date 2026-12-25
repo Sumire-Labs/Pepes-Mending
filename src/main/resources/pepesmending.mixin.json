@@ -129,6 +129,8 @@
     "loliasm.TextureAtlasSpriteAccessor",
     "mekanism.ModelLargeSolarNeutronActivatorMixin",
     "mekanism.MultiblockMachineClientProxyMixin",
+    "mekanism.RenderTransmitterBaseMixin",
+    "mekanism.TileEntityTransmitterMixin",
     "mekeng.GasPartModelsMixin",
     "minecraft.MinecraftAccessor",
     "minecraft.ParticleManagerMixin",

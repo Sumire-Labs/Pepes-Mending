@@ -159,6 +159,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Speeds up loading QIO Processing's recipes at startup, making every launch faster.
 - Loads only the used part of the huge screen texture of the Large Solar Neutron Activator, making every launch faster and saving 256 MB of video memory.
+- Checks less often which pipes and cables the player can see into, making every frame faster near many of them.
 - Fixes machines duplicating the items they eject.
 - Fixes the missing sounds of several machines and factories, such as the Organic Farm Factories and the CNC Rolling Machine.
 
