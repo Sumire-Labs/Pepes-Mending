@@ -18,6 +18,7 @@
     "bogosorter.RefillHandlerMixin",
     "botania.ItemBaubleMixin",
     "botanicadds.IngredientAnythingMixin",
+    "buildcraft.FacadeStateManagerMixin",
     "buildcraft.ScriptableRegistryMixin",
     "cloudworks.CloudworksBootstrapMixin",
     "cloudworks.QIOResourceDescriptorMixin",
