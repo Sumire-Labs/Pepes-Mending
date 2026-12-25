@@ -207,6 +207,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Railcraft
 
 - Fixes a crash when right-clicking the Redstone Flux Loader or Unloader.
+- Fixes the missing textures of the Force Track Emitter as an item.
 
 ### RFTools
 

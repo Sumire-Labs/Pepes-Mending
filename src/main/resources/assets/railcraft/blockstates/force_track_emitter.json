@@ -1,0 +1,18 @@
+{
+  "forge_marker": 1,
+  "variants": {
+    "inventory": [
+      {
+        "model": "railcraft:force_track_emitter",
+        "transform": "forge:default-block",
+        "textures": {
+          "particle": "railcraft:blocks/force_track_emitter_side_unpowered",
+          "front": "railcraft:blocks/force_track_emitter_facing_unpowered",
+          "side": "railcraft:blocks/force_track_emitter_side_unpowered",
+          "colored_front": "railcraft:blocks/force_track_emitter_facing_unpowered_colored",
+          "colored_side": "railcraft:blocks/force_track_emitter_side_unpowered_colored"
+        }
+      }
+    ]
+  }
+}
