@@ -9,6 +9,7 @@ import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
+import com.sumirelabs.pepesmending.valkyrienskies.ClientMethods;
 import com.sumirelabs.pepesmending.valkyrienskies.ControlKeys;
 
 import zone.rong.mixinbooter.service.ModDiscoverer;
@@ -65,6 +66,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
     @Override
     public void preApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
         if (mixinClassName.endsWith(".valkyrienskies.ShipControlsServerMixin")) ControlKeys.remove(targetClass);
+        if (mixinClassName.endsWith(".valkyrienskies.ValkyrienUtilsServerMixin")) ClientMethods.remove(targetClass);
     }
 
     @Override

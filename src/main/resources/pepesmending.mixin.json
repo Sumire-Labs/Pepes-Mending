@@ -105,7 +105,8 @@
     "minecraft.ItemRecordServerMixin",
     "minecraft.PlayerCapabilitiesServerMixin",
     "minecraft.WorldServerMixin",
-    "valkyrienskies.ShipControlsServerMixin"
+    "valkyrienskies.ShipControlsServerMixin",
+    "valkyrienskies.ValkyrienUtilsServerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
