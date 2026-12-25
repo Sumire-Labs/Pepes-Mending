@@ -84,6 +84,7 @@
     "vintagefix.SimpleTextureMixin"
   ],
   "server": [
+    "extrautils2.MetaPropertyServerMixin",
     "minecraft.AxisAlignedBBServerMixin",
     "minecraft.BiomeServerMixin",
     "minecraft.EntityItemServerMixin",

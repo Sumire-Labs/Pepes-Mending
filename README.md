@@ -66,6 +66,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Extra Utilities 2
 
 - Fixes an error when breaking a Creative Harvest block that doesn't imitate another block.
+- Fixes machines getting stuck in Blood Magic's Sigil of Transposition on dedicated servers, and errors in the server's log at every start.
 
 ### Forge
 
