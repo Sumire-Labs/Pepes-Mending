@@ -59,6 +59,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Speeds up finding and loading mod classes, making every launch faster.
 - Keeps Galacticraft, Fluidlogged API and OpenComputers from needlessly reading thousands of classes at startup, making every launch faster.
+- Keeps Java from copying the list of all files in signed mods for each of their classes, making every launch faster.
 
 ### CoFH Core
 

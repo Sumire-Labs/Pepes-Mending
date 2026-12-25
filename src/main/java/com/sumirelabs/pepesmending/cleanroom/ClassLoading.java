@@ -36,6 +36,11 @@ public final class ClassLoading {
             LOGGER.warn("Can't keep coremods from reading every class, so starting takes a little longer", e);
         }
         try {
+            SignedJars.install();
+        } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
+            LOGGER.warn("Can't shorten the manifests of signed mods, so starting takes a little longer", e);
+        }
+        try {
             ClassPathLookup.install(loader);
         } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
             LOGGER.warn("Can't speed up finding classes, so starting takes a little longer", e);

@@ -177,14 +177,17 @@ public final class ClassPathLookup {
             otherLoaders = append(otherLoaders, loader);
             return;
         }
+        boolean signed = false;
         Set<String> packages = new HashSet<>();
         Enumeration<JarEntry> entries = ((JarFile) read(loader.getClass(), "jar", loader)).entries();
         while (entries.hasMoreElements()) {
             String name = entries.nextElement().getName();
+            signed |= name.startsWith("META-INF/") && name.endsWith(".SF");
             if (!name.endsWith(".class")) continue;
             packages.add(packageOf(name));
             if (name.startsWith(VERSIONS)) packages.add(packageOf(name.substring(name.indexOf('/', VERSIONS.length()) + 1)));
         }
+        if (signed) SignedJars.dropDigests((URL) read(loader.getClass().getSuperclass(), "base", loader));
         for (String name : packages) {
             Object[] before = loadersByPackage.get(name);
             loadersByPackage.put(name, append(before == null ? otherLoaders : before, loader));
