@@ -1,0 +1,37 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "betternether"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "betternether:quartz_stained_glass_framed"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "betternether:quartz_glass_framed"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "betternether:quartz_glass_framed",
+      "data": 32767
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "dyeLightGray"
+    }
+  },
+  "result": {
+    "item": "betternether:quartz_stained_glass_framed",
+    "data": 8,
+    "count": 8
+  }
+}

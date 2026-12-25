@@ -28,6 +28,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### BetterNether
 
 - Fixes the Chest of Drawers deleting its items when broken.
+- Fixes light gray quartz glass, plain and framed, which couldn't be crafted.
 
 ### Blood Magic
 
