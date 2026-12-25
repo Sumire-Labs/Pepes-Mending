@@ -1,0 +1,38 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "harvestcraft"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "harvestcraft:imitationcrabsticksitem"
+    }
+  ],
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "toolCuttingboard"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "cropWheat"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllfishcooked"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "listAllegg"
+    },
+    {
+      "item": "minecraft:dye",
+      "data": 1
+    }
+  ],
+  "result": {
+    "item": "harvestcraft:imitationcrabsticksitem"
+  }
+}

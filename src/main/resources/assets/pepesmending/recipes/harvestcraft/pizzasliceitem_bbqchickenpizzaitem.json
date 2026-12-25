@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "harvestcraft"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "harvestcraft:pizzasliceitem"
+    }
+  ],
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "toolCuttingboard"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "foodBbqchickenpizza"
+    }
+  ],
+  "result": {
+    "item": "harvestcraft:pizzasliceitem",
+    "count": 9
+  }
+}
