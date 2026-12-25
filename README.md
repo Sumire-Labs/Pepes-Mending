@@ -82,6 +82,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### MalisisDoors
 
 - Fixes a crash when right-clicking a broken force field.
+- Fixes force fields and rusty hatches for everyone but the player who placed them. Until they rejoined, others saw only the first block of a force field and could not pass through open ones.
 
 ### Mekanism CE Unofficial
 
