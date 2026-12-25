@@ -67,6 +67,7 @@
     "randomthings.TileEntityGlobalChatDetectorMixin",
     "rftools.HeldModuleContainerMixin",
     "riftlib.AnimatedLocatorMixin",
+    "roughlyenoughids.BlockStateContainerMixin",
     "slashblade.BlastEdgeMixin",
     "stellarcore.NBTTagPrimitivePoolMixin",
     "techguns.BasicInventoryTileEntMixin",
