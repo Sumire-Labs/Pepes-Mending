@@ -139,6 +139,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### JourneyMap
 
 - Keeps the themes from being unpacked again at every launch, making it faster.
+- Updates the minimap behind open windows only as often as without them, making windows faster.
 - Fixes log spam when mapping blocks that use CodeChickenLib models, such as Thermal Expansion machines.
 - Fixes a crash when a window of ModularUI opens while one of JourneyMap's popups is open.
 
