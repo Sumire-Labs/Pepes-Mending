@@ -29,7 +29,7 @@ import org.objectweb.asm.Type;
  * Java asks every jar and folder in turn, several times for each class, which adds up with hundreds of mods. This
  * replaces the class path inside a class loader by a subclass that knows the packages of each jar and folder. Everything
  * else, including the search in the ones that are left, is still done by Java's own class path, so the result is the
- * same. Only packages that are added to a folder after a class of theirs was looked for stay unnoticed.
+ * same. Only packages that are added to a folder while the game runs may stay unnoticed.
  */
 public final class ClassPathLookup {
 
@@ -50,6 +50,8 @@ public final class ClassPathLookup {
     private int indexedLoaders;
     /** Without the folders that don't have the package. Starts anew when the class path grows. */
     private volatile Map<String, Object[]> candidatesByPackage = new ConcurrentHashMap<>();
+    /** What the disk answered, by folder and package. */
+    private final Map<List<Object>, Boolean> packagesInFolders = new ConcurrentHashMap<>();
 
     private final AtomicInteger changes = new AtomicInteger();
     private volatile int indexedChanges = -1;
@@ -126,10 +128,17 @@ public final class ClassPathLookup {
         if (candidates != null) return candidates;
         Object[] all = loadersByPackage.get(name);
         candidates = Arrays.stream(all == null ? otherLoaders : all)
-            .filter(loader -> !loader.getClass().getName().endsWith("$FileLoader") || call(findInLoader, loader, name) != null)
+            .filter(loader -> !loader.getClass().getName().endsWith("$FileLoader") || hasPackage(loader, name))
             .toArray();
         known.put(name, candidates);
         return candidates;
+    }
+
+    /** Asking the disk is slow on Windows, so this doesn't look for packages inside of missing ones. */
+    private boolean hasPackage(Object folder, String name) {
+        if (!name.isEmpty() && !hasPackage(folder, packageOf(name.substring(0, name.length() - 1)))) return false;
+        return packagesInFolders
+            .computeIfAbsent(Arrays.asList(folder, name), key -> call(findInLoader, folder, name) != null);
     }
 
     /** Called by the subclass after something was added to the class path. */
