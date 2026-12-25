@@ -270,6 +270,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.
 - Keeps Blast Edge from checking the rain for every living entity in every tick, making the server faster.
 
+### SquirrelTweaks
+
+- Keeps headlights and Clearview Glass from asking all mods for their data at every draw call, making every frame faster.
+
 ### StellarCore
 
 - Speeds up looking for missing textures with `ResourceExistStateCache`, making every launch and resource reload faster.

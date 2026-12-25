@@ -139,6 +139,7 @@
     "oceanapi.OceanAPIConfigMixin",
     "oceanicexpanse.ParticleBaseMixin",
     "slashblade.BladeSpecialRenderMixin",
+    "squirreltweaks.WorldStateMixin",
     "stellarcore.ClasspathAssetIndexMixin",
     "stellarcore.DefaultResourcePackMixin",
     "valkyrienskies.ShipParticleSpawnerInvoker",
