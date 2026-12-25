@@ -29,6 +29,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a crash when shift-clicking in the window of an item routing node with a full inventory.
 
+### Blood Smeltery
+
+- Fixes crafting demon will from a bucket, which also took buckets of other fluids and always gave raw will.
+
 ### BogoSorter
 
 - Fixes the hotbar auto-refill duplicating SlashBlade's blades and deleting spare ones.
