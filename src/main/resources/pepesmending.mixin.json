@@ -62,6 +62,7 @@
     "randomthings.EntityTimeAcceleratorMixin",
     "randomthings.TileEntityGlobalChatDetectorMixin",
     "rftools.HeldModuleContainerMixin",
+    "riftlib.AnimatedLocatorMixin",
     "slashblade.BlastEdgeMixin",
     "techguns.BasicInventoryTileEntMixin",
     "tofucraft.ContainerSaltFurnaceMixin",

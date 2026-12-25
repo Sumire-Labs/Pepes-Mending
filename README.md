@@ -214,6 +214,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes a crash when moving the Modifier or Filter Module with the number keys while its window is open.
 
+### RiftLib
+
+- Fixes a crash of dedicated servers when a block with particles, such as SquirrelTweaks' Rope Connector, is placed. The world crashed again whenever that block was loaded.
+
 ### SlashBlade
 
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.
