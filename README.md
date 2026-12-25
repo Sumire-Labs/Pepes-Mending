@@ -117,6 +117,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Oceanic Expanse
 
 - Fixes an error on dedicated servers when using Bleak Mulch.
+- Fixes server lag caused by turtles and crabs that spawn on beaches without a limit.
 
 ### OpenComputers Rescaled
 

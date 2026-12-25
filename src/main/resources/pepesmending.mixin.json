@@ -36,6 +36,7 @@
     "moreplanets.BeaconColorMixin",
     "moreplanets.BlockAntiGravityOreMixin",
     "moreplanets.BlockCreepMixin",
+    "oceanicexpanse.BeachAnimalMixin",
     "oceanicexpanse.ItemBleakMixin",
     "opencomputers.AssemblerMixin",
     "opencomputers.EarlyResultMixin",
