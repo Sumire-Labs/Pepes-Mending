@@ -17,18 +17,19 @@ import net.minecraftforge.fml.common.asm.transformers.DeobfuscationTransformer;
  */
 public final class ModClassRemap extends DeobfuscationTransformer {
 
-    /** The classes as they were read from the jars. */
-    private final Map<String, byte[]> read;
+    /** Holds the classes as they were read from the jars. LoliASM and VintageFix replace this map to free memory. */
+    private final Field cache;
+    private final ClassLoader loader;
 
-    private ModClassRemap(Map<String, byte[]> read) {
-        this.read = read;
+    private ModClassRemap(Field cache, ClassLoader loader) {
+        this.cache = cache;
+        this.loader = loader;
     }
 
-    @SuppressWarnings("unchecked")
     static void install(Class<?> foundation, ClassLoader loader) throws ReflectiveOperationException {
         Field cache = foundation.getDeclaredField("resourceCache");
         cache.setAccessible(true);
-        IClassTransformer replacement = new ModClassRemap((Map<String, byte[]>) cache.get(loader));
+        IClassTransformer replacement = new ModClassRemap(cache, loader);
         // This runs while the list is iterated, so only swap the entry.
         ListIterator<IClassTransformer> transformers = Launch.classLoader.getTransformers().listIterator();
         while (transformers.hasNext()) {
@@ -38,10 +39,18 @@ public final class ModClassRemap extends DeobfuscationTransformer {
 
     @Override
     public byte[] transform(String name, String transformedName, byte[] bytes) {
-        if (bytes != null && isModClass(name) && isModClass(transformedName) && Arrays.equals(bytes, read.get(name))) {
+        if (bytes != null && isModClass(name) && isModClass(transformedName) && Arrays.equals(bytes, readFromJar(name))) {
             return bytes;
         }
         return super.transform(name, transformedName, bytes);
+    }
+
+    private byte[] readFromJar(String name) {
+        try {
+            return (byte[]) ((Map<?, ?>) cache.get(loader)).get(name);
+        } catch (IllegalAccessException e) {
+            throw new IllegalStateException(e);
+        }
     }
 
     /** Obfuscated classes have no package, and the classes of Forge and Cleanroom refer to them. */
