@@ -112,6 +112,7 @@
   ],
   "client": [
     "arcanearchives.TintUtilsMixin",
+    "arsmagica2.AMIngameGUIMixin",
     "astralsorcery.AssetLibraryMixin",
     "buildcraft.ClientProxyMixin",
     "buildcraft.FluidHeatCategoryMixin",

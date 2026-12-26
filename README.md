@@ -29,6 +29,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes burnout never recovering after touching liquid essence at magic level 0, which kept draining hunger.
 - Fixes the Bound Bow, which couldn't shoot.
+- Fixes enchanted armor turning into purple shapes in the armor display on the left side of the screen.
 
 ### Astral Sorcery
 
