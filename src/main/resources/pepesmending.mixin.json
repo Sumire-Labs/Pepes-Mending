@@ -72,6 +72,7 @@
     "opencomputers.EarlyResultMixin",
     "opencomputers.RTreeMixin",
     "opencomputers.SuckResultMixin",
+    "phantoms.CommonProxyMixin",
     "planarartifice.BlockSmelterPAMixin",
     "quark.SlabsToBlocksMixin",
     "quark.VariedDungeonsMixin",

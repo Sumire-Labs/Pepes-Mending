@@ -245,6 +245,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Fixes seven recipes that couldn't be crafted, such as Lychee Tea, Garlic Steak and slicing a BBQ Chicken Pizza.
 
+### Phantoms
+
+- Fixes phantoms coming after half the time without sleep that is set in the config, and twice as often.
+
 ### Planar Artifice
 
 - Fixes smelteries deleting their items when broken.
