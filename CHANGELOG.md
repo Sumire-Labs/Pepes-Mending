@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.5] - 2026-12-26
+
+### Features
+
+- **phantoms**: Let everyone count as rested when the night is skipped ([`b4d3525`](https://github.com/Sumire-Labs/Pepes-Mending/commit/b4d3525c0cbd6a09cdab310c528f4f7254dcd11c))
+
+### Bug Fixes
+
+- **arsmagica2**: Show enchanted armor in the armor display ([`751ce6e`](https://github.com/Sumire-Labs/Pepes-Mending/commit/751ce6e8c12fdb48e0a642677792c4dc5faf6b27))
+- **phantoms**: Count the time without sleep at normal speed ([`5f096e9`](https://github.com/Sumire-Labs/Pepes-Mending/commit/5f096e9fcf1e7664efda5ca92e700b2e8cb790f9))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.4...0.1.5
+
+
 ## [0.1.4] - 2026-12-26
 
 ### Bug Fixes
