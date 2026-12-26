@@ -63,6 +63,8 @@
     "moreplanets.EventHooksCommonMixin",
     "mystcraft.ChunkProfileDataMixin",
     "mystcraft.ChunkProfilerMixin",
+    "mystcraft.ProfilingWorldAccessor",
+    "mystcraft.ProfilingWorldChunksMixin",
     "mystcraft.WorldGenLakesAdvMixin",
     "oceanicexpanse.BeachAnimalMixin",
     "oceanicexpanse.ItemBleakMixin",
