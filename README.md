@@ -248,6 +248,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Phantoms
 
 - Fixes phantoms coming after half the time without sleep that is set in the config, and twice as often.
+- Lets all players count as rested when enough of them slept to skip the night, also with Morpheus or Quark's improved sleeping, so phantoms don't come for those who stayed awake.
 
 ### Planar Artifice
 
