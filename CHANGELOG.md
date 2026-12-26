@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.4] - 2026-12-26
+
+### Bug Fixes
+
+- **mekanism**: Show the contents of pipes at the edges of the screen ([`0157b7d`](https://github.com/Sumire-Labs/Pepes-Mending/commit/0157b7daa7fffdca933e1a49a4fc307d01aa4761))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.3...0.1.4
+
+
 ## [0.1.3] - 2026-12-26
 
 ### Bug Fixes
