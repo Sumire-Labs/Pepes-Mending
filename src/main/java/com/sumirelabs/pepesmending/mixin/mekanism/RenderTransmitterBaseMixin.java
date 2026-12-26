@@ -13,6 +13,7 @@ import com.llamalad7.mixinextras.sugar.Cancellable;
 import com.llamalad7.mixinextras.sugar.Local;
 import com.sumirelabs.pepesmending.mekanism.LastSight;
 import com.sumirelabs.pepesmending.mekanism.PipeContents;
+import com.sumirelabs.pepesmending.mekanism.ScreenView;
 
 import mekanism.client.render.transmitter.RenderTransmitterBase;
 import mekanism.common.ColourRGBA;
@@ -24,7 +25,11 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Vec3d;
 
 /**
- * Makes every frame faster near many pipes and cables.
+ * Fixes the contents of pipes and cables disappearing near the edges of the screen, and makes every frame faster near
+ * many of them.
+ * <p>
+ * Mekanism skips the contents of those outside of the view, but took the field of view from the settings for its
+ * width. It is the height, and the view also widens while sprinting. Use the view that is really drawn.
  * <p>
  * To skip the contents of hidden ones, Mekanism looks for blocks between each of them and the player in every frame, up
  * to seven times. Do that at most ten times a second. The quick checks for the distance and the direction the player
@@ -34,6 +39,16 @@ import net.minecraft.util.math.Vec3d;
  */
 @Mixin(value = RenderTransmitterBase.class, remap = false)
 public abstract class RenderTransmitterBaseMixin {
+
+    @WrapOperation(
+        method = "shouldRenderTransmitterInterior",
+        at = @At(
+            value = "INVOKE",
+            target = "Lmekanism/client/render/transmitter/RenderTransmitterBase;getFacingDotThreshold()D"))
+    private double pepesmending$useWholeScreen(RenderTransmitterBase<?> renderer, Operation<Double> original,
+        @Local(ordinal = 0) double distanceSq) {
+        return ScreenView.minFacingDot(Math.sqrt(distanceSq));
+    }
 
     @WrapOperation(
         method = "shouldRenderTransmitterInterior",

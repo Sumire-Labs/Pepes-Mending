@@ -139,6 +139,7 @@
     "mekanism.RenderTransmitterBaseMixin",
     "mekanism.TileEntityThermalEvaporationControllerMixin",
     "mekeng.GasPartModelsMixin",
+    "minecraft.ActiveRenderInfoAccessor",
     "minecraft.BlockStateContainerAccessor",
     "minecraft.MinecraftAccessor",
     "minecraft.ParticleManagerMixin",

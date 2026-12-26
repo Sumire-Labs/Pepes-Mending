@@ -164,6 +164,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 - Speeds up loading QIO Processing's recipes at startup, making every launch faster.
 - Loads only the used part of the huge screen texture of the Large Solar Neutron Activator, making every launch faster and saving 256 MB of video memory.
+- Fixes the contents of pipes and cables disappearing near the edges of the screen.
 - Checks less often which pipes, cables and Thermal Evaporation Plants the player can see into, making every frame faster near many of them.
 - Speeds up drawing the contents of pipes and cables.
 - Fixes machines duplicating the items they eject.
