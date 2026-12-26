@@ -90,6 +90,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### CodeChickenLib
 
 - Uses the mod files that Forge keeps open instead of opening all of them again, making every launch faster.
+- Fixes chunks staying in memory when they are unloaded without being saved. With Mystcraft, servers ran out of memory after a few hours.
 
 ### CoFH Core
 

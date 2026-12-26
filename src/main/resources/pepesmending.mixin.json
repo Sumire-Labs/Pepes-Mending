@@ -23,6 +23,8 @@
     "carryon.PickupHandlerMixin",
     "cloudworks.CloudworksBootstrapMixin",
     "cloudworks.QIOResourceDescriptorMixin",
+    "codechickenlib.WorldExtensionManagerMixin",
+    "codechickenlib.WorldExtensionMixin",
     "cofhcore.ContainerCoreMixin",
     "crossbows.ItemCrossbowMixin",
     "cyclic.ItemPistonWandMixin",
