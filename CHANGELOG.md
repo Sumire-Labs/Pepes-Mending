@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.3] - 2026-12-26
+
+### Bug Fixes
+
+- **cleanroom**: Stop keeping every class file in memory ([`ee5d967`](https://github.com/Sumire-Labs/Pepes-Mending/commit/ee5d9678258b398006716530be0dc6f0aec57f37))
+- **codechickenlib**: Free chunks that are unloaded without being saved ([`970bd5f`](https://github.com/Sumire-Labs/Pepes-Mending/commit/970bd5fc5b9fc7afc2e29a5c125c70869fcae8c2))
+- **mystcraft**: Let the count of ores finish ([`d058803`](https://github.com/Sumire-Labs/Pepes-Mending/commit/d05880304eb3892db97e6fcd1286612d76a24358))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.2...0.1.3
+
+
 ## [0.1.2] - 2026-12-25
 
 ### Bug Fixes
