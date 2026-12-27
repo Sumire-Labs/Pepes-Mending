@@ -208,6 +208,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 
 ### ModularUI
 
+- Fixes the name of the mod being shown twice in the tooltips of backpacks and other windows made with ModularUI, if another mod such as Celeritas Extra adds it too.
 - Fixes Thaumcraft's aspects being plain colored squares in the tooltips of backpacks and other windows made with ModularUI.
 - Fixes the aspects and other icons covering the text of these tooltips when a line below them is wrapped.
 - Fixes the longest line of these tooltips losing its last word to the next line with Aoyama's Modern Font.

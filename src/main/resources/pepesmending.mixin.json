@@ -163,6 +163,7 @@
     "modernfont.GlyphAtlasTextureMixin",
     "modernfont.ModernFontRendererMixin",
     "modularui.GuiDrawMixin",
+    "modularui.MCHelperMixin",
     "modularui.RichTextAccessor",
     "modularui.RichTextCompilerMixin",
     "modularui.RichTooltipMixin",
