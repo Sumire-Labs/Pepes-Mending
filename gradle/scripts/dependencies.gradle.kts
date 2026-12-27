@@ -34,6 +34,7 @@ dependencies {
 
     // Patched mods, and mods those patches call. Only needed to compile: patches for a missing mod are never applied.
     listOf(
+        "ae2-extended-life-570458:6302098", // 0.56.7
         "ae2uel-wireless-universal-terminal-1196988:9097796", // 1.2.11
         "agricraft-refitted-1459246:8174029", // 2.18.0
         "arcane-archives-legacy-1555749:8230996", // 0.2.2-beta

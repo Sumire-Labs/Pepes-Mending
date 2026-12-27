@@ -114,6 +114,8 @@
     "valkyrienskies.WorldShipLoadingControllerMixin"
   ],
   "client": [
+    "ae2.AppEngSlotMixin",
+    "ae2.GuiContainerMixin",
     "arcanearchives.TintUtilsMixin",
     "arsmagica2.AMIngameGUIMixin",
     "astralsorcery.AssetLibraryMixin",

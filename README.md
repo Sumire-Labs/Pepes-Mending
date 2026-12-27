@@ -4,6 +4,10 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 
 ## Patches
 
+### AE2 Unofficial Extended Life
+
+- Fixes counts being drawn twice, small and large, in pattern terminals, ME interfaces and other screens when Arcane Archives is installed.
+
 ### AE2UEL Wireless Universal Terminal
 
 - Fixes an error when adding a terminal to an empty universal terminal in a crafting grid.
