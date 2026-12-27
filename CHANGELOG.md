@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.1.6] - 2026-12-27
+
+### Features
+
+- Add an icon ([`e4ab7e6`](https://github.com/Sumire-Labs/Pepes-Mending/commit/e4ab7e6f5c1c20d05f5ade384df4fff5c606d9ed))
+
+### Bug Fixes
+
+- **ae2**: Draw counts in slots only once ([`ac9456e`](https://github.com/Sumire-Labs/Pepes-Mending/commit/ac9456e043d9364b4e4e6a0d8308140469bf926f))
+- **arsmagica2**: Show all sides of the workbench and inscription table ([`631dc05`](https://github.com/Sumire-Labs/Pepes-Mending/commit/631dc05a583117149bc2166df28b4d1c9c000373))
+- **traders**: Make wandering traders as rare as in newer versions ([`ee163da`](https://github.com/Sumire-Labs/Pepes-Mending/commit/ee163daa859cbd996c741277d0caf035dc27885f))
+- **randomthings**: Don't crash with a Time in a Bottle on Railcraft's machines ([`286d607`](https://github.com/Sumire-Labs/Pepes-Mending/commit/286d607d530d9cdb5cd964668a9dc317ff7297fb))
+- **minecraft**: Keep the contents of blocks from swaying away from them ([`9c3efb2`](https://github.com/Sumire-Labs/Pepes-Mending/commit/9c3efb2020d0e791b2537de47b738854a5343ef5))
+- **modularui**: Show icons of other mods correctly in tooltips ([`57b416f`](https://github.com/Sumire-Labs/Pepes-Mending/commit/57b416f53cf626d481b4ce301869c5ef5a0d9b39))
+- **lemonskin**: Keep the food icons off the name of the mod ([`ed25ea7`](https://github.com/Sumire-Labs/Pepes-Mending/commit/ed25ea7736cf4c9809cd353f104f95887684f8b7))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.5...0.1.6
+
+
 ## [0.1.5] - 2026-12-26
 
 ### Features
