@@ -1,6 +1,6 @@
 # Pepe's Mending
 
-A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while playing and make a few things run faster.
+A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for the modpack we play.
 
 ## Patches
 
