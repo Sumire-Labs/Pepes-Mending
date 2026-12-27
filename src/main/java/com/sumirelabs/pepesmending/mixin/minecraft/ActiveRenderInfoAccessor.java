@@ -10,6 +10,12 @@ import net.minecraft.client.renderer.ActiveRenderInfo;
 @Mixin(ActiveRenderInfo.class)
 public interface ActiveRenderInfoAccessor {
 
+    /** The view matrix that the world is being drawn with. */
+    @Accessor("MODELVIEW")
+    static FloatBuffer pepesmending$getModelview() {
+        throw new AssertionError();
+    }
+
     /** The projection matrix that the world is being drawn with. */
     @Accessor("PROJECTION")
     static FloatBuffer pepesmending$getProjection() {
