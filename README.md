@@ -198,6 +198,12 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Fixes sounds of Extra Biome Travels, Mutant Creatures and other mods that caused errors instead of playing on dedicated servers.
 - Fixes 181 names from Minecraft and 36 mods that showed up as raw text such as `entity.BladeStand.name`, in English and Japanese.
 
+### ModularUI
+
+- Fixes Thaumcraft's aspects being plain colored squares in the tooltips of backpacks and other windows made with ModularUI.
+- Fixes the aspects and other icons covering the text of these tooltips when a line below them is wrapped.
+- Fixes the longest line of these tooltips losing its last word to the next line with Aoyama's Modern Font.
+
 ### More MekaSuit Modules
 
 - Fixes the Automatic Extinguish, Knockback Control, Execution and Percentage Damage Limit Unit, which couldn't be crafted.
