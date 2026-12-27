@@ -156,6 +156,10 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Fixes log spam when mapping blocks that use CodeChickenLib models, such as Thermal Expansion machines.
 - Fixes a crash when a window of ModularUI opens while one of JourneyMap's popups is open.
 
+### LemonSkin
+
+- Fixes the hunger and saturation icons covering the name of the mod in the tooltips of backpacks and other windows made with ModularUI.
+
 ### LoliASM
 
 - Compresses animated textures and those that mods make themselves once they are on the graphics card, freeing over 100 MB of memory on clients.

@@ -140,6 +140,7 @@
     "journeymap.LayeredScreenAccessor",
     "journeymap.MinecraftMixin",
     "journeymap.ScreenEventHandlerMixin",
+    "lemonskin.TooltipOverlayHandlerMixin",
     "loliasm.FramesTextureDataMixin",
     "loliasm.TextureAtlasSpriteAccessor",
     "mekanism.LastSightMixin",
