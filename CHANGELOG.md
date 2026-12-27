@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.7] - 2026-12-27
+
+### Bug Fixes
+
+- **hammerlib**: Keep Carry On from leaving invisible machines behind ([`3809a8b`](https://github.com/Sumire-Labs/Pepes-Mending/commit/3809a8b3f16baf43844fe0b466219b7820d1b91f))
+- **modularui**: Show the name of the mod only once in tooltips ([`2c2f5b2`](https://github.com/Sumire-Labs/Pepes-Mending/commit/2c2f5b268058ecf1129dd8224e2c4576633f28df))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.6...0.1.7
+
+
 ## [0.1.6] - 2026-12-27
 
 ### Features
