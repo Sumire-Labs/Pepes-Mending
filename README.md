@@ -345,6 +345,7 @@ A collection of patches for Minecraft 1.12.2 that fix bugs I ran into while play
 ### Wandering Traders Backport
 
 - Fixes server lag caused by traders endlessly searching for a path to a place they can't reach.
+- Makes traders as rare as in Minecraft 1.14 and later. They came about six times as often.
 
 ## Dependencies
 

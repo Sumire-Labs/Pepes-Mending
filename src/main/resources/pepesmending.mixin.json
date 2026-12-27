@@ -92,6 +92,7 @@
     "thaumicaugmentation.WardEventHandlerMixin",
     "tofucraft.ContainerSaltFurnaceMixin",
     "traders.EntityAITraderWanderMixin",
+    "traders.WanderingTraderSpawnerMixin",
     "valkyrienskies.AnchoredMountMixin",
     "valkyrienskies.EntityCollisionInjectorMixin",
     "valkyrienskies.EntityDraggableInvoker",
