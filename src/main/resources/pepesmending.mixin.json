@@ -118,6 +118,7 @@
     "ae2.GuiContainerMixin",
     "arcanearchives.TintUtilsMixin",
     "arsmagica2.AMIngameGUIMixin",
+    "arsmagica2.TableMixin",
     "astralsorcery.AssetLibraryMixin",
     "buildcraft.ClientProxyMixin",
     "buildcraft.FluidHeatCategoryMixin",
