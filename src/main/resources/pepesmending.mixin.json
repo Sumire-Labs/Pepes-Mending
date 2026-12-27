@@ -36,6 +36,7 @@
     "forge.ForgeHooksMixin",
     "forge.ForgeRegistryMixin",
     "forge.WorldMixin",
+    "hammerlib.TileHandlerMixin",
     "ic2.ItemToolPainterMixin",
     "ic2.RecipeResolverMixin",
     "iceandfire.DragonCaveMixin",

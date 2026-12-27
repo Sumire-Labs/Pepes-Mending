@@ -140,6 +140,10 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Counts the pages of the item list once per change instead of twice per frame, making windows faster.
 - Keeps the item list from reading image files again when turning pages and searching with LoliASM installed.
 
+### HammerLib
+
+- Fixes invisible copies of machines and other blocks staying behind and running until the next restart after placing them with Carry On. Mekanism's machines also got no power from IndustrialCraft 2 because of this.
+
 ### Ice and Fire: RotN Edition
 
 - Halves the pause of the server when a dragon cave is generated.
