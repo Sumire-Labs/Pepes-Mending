@@ -365,6 +365,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Skips physics and the search for ships in dimensions without ships, making the server faster.
 - Keeps every entity from looking for ships around it while none is loaded, making the server faster.
 - Remembers whether a world can have ships instead of comparing names for every block that is looked up, making both sides faster.
+- Checks whether water inside ships has to be hidden only while an entity updates instead of for every block that is looked up, raising the FPS.
 
 ### VintageFix
 

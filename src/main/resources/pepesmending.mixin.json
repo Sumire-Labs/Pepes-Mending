@@ -112,6 +112,7 @@
     "valkyrienskies.PhysXWorldBackendMixin",
     "valkyrienskies.ShipCapabilitiesAccessor",
     "valkyrienskies.ShipManagersMixin",
+    "valkyrienskies.ShipWaterVolumeMaskMixin",
     "valkyrienskies.ShipWaterVolumeMixin",
     "valkyrienskies.ShipWorldMixin",
     "valkyrienskies.VSWorldPhysicsLoopMixin",
