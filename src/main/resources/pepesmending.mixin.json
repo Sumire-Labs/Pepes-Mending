@@ -89,6 +89,7 @@
     "riftlib.AnimatedLocatorMixin",
     "roughlyenoughids.BlockStateContainerMixin",
     "slashblade.BlastEdgeMixin",
+    "slashblade.EntityPlayerMPMixin",
     "stellarcore.NBTTagPrimitivePoolMixin",
     "techguns.BasicInventoryTileEntMixin",
     "thaumicaugmentation.ChunkMixin",

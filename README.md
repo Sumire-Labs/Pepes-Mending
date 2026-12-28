@@ -322,6 +322,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 ### SlashBlade
 
 - Fixes blade durability not showing correctly on the hotbar when Gnetum is installed.
+- Fixes blades staying in the hand after they were dropped or broke while charging or attacking, for example when ExtraBotany's Guardian of Gaia knocks them out of the hand.
 - Keeps Blast Edge from checking the rain for every living entity in every tick, making the server faster.
 
 ### Sound Physics Remixin

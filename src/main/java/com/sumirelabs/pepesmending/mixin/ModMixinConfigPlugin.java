@@ -60,6 +60,7 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
                 !exists("optifine/OptiFineForgeTweaker.class");
             case "moreplanets.EventHooksCommonMixin" -> ModDiscoverer.isModPresent("moreplanets");
             case "roughlyenoughids.BlockStateContainerMixin" -> ModDiscoverer.isModPresent("jeid");
+            case "slashblade.EntityPlayerMPMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
             // Older versions of Sound Physics have no copy of the world.
             case "soundphysics.ChunkMixin" -> exists("com/sonicether/soundphysics/world/WorldProxy.class");
             case "stellarcore.DefaultResourcePackMixin" -> ModDiscoverer.isModPresent("stellar_core");
