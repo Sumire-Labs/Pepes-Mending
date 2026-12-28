@@ -43,6 +43,10 @@ public class ModMixinConfigPlugin implements IMixinConfigPlugin {
             case "bogosorter.RefillHandlerMixin" -> ModDiscoverer.isModPresent("flammpfeil.slashblade");
             case "carryon.PickupHandlerMixin" -> ModDiscoverer.isModPresent("mekanism");
             case "expandedevents.ContainerEnchantmentMixin" -> ModDiscoverer.isModPresent("expandedevents");
+            // Forge and old versions of Cleanroom call their listeners in another way.
+            // With this property, Forge notes the mod in the log for each of them.
+            case "cleanroom.EventBusMixin" -> !Boolean.getBoolean("fml.LogContext")
+                && exists("net/minecraftforge/fml/common/eventhandler/EventListenerFactory.class");
             // JEI and old versions of HEI have no groups.
             case "hei.IngredientFilterMixin" -> exists("mezz/jei/ingredients/group/CollapsedGroupIngredient.class");
             // JourneyMap 5 does not have what these need.
