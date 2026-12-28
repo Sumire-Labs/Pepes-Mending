@@ -189,6 +189,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Speeds up drawing the contents of pipes and cables.
 - Fixes machines duplicating the items they eject.
 - Fixes machines, such as the Organic Farm Factories, taking items from pipes only now and then.
+- Fixes items from the AE Crafting Upgrade and QIO Processing being split over all slots of factories that have sorting turned off. Recipes that need several of an item, such as those of Stamping Factories, often never started because of this.
 - Fixes newly placed factories showing up as Smelting Factories to players without access until they rejoined.
 - Fixes the missing sounds of several machines and factories, such as the Organic Farm Factories and the CNC Rolling Machine.
 
