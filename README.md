@@ -182,6 +182,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Checks less often which pipes, cables and Thermal Evaporation Plants the player can see into, making every frame faster near many of them.
 - Speeds up drawing the contents of pipes and cables.
 - Fixes machines duplicating the items they eject.
+- Fixes machines, such as the Organic Farm Factories, taking items from pipes only now and then.
 - Fixes newly placed factories showing up as Smelting Factories to players without access until they rejoined.
 - Fixes the missing sounds of several machines and factories, such as the Organic Farm Factories and the CNC Rolling Machine.
 
