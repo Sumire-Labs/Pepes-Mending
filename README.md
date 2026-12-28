@@ -4,6 +4,11 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 
 ## Patches
 
+### AE2 Stuff Unofficial
+
+- Fixes looking into blocks through the openings that resource packs such as ModernityExtra give the Advanced Inscriber.
+- Makes the Advanced Inscriber face the player who places it. Wrenches can turn it. Its front always faced north before.
+
 ### AE2 Unofficial Extended Life
 
 - Fixes counts being drawn twice, small and large, in pattern terminals, ME interfaces and other screens when Arcane Archives is installed.
