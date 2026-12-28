@@ -161,6 +161,7 @@
     "minecraft.RenderManagerMixin",
     "minecraft.TextureMapMixin",
     "minecraft.TextureUtilMixin",
+    "minecraft.TileEntityRendererDispatcherMixin",
     "modernfont.GlyphAtlasMixin",
     "modernfont.GlyphAtlasTextureMixin",
     "modernfont.ModernFontRendererMixin",

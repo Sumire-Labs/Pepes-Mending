@@ -206,6 +206,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Speeds up drawing particles and skips those that are not on the screen, making places with many of them faster.
 - Speeds up saving and unloading chunks when many blocks wait for an update, making exploring smoother.
 - Keeps the contents of pipes and machines from swaying away from their blocks when a mod shifts the view while drawing. The log then says what did it.
+- Fixes flat parts of machines flickering next to skulls, Energy Cubes and other blocks that change how everything after them is drawn, such as the rack of the Chemical Laboratory of Techguns.
 - Restores small methods that only the client has but that mods also use on the server. This fixes items, mobs and commands of Ars Magica 2, Blood Magic, Botania Applie, CloudWorks, Compact Machines, Cyclic, Galacticraft, MFFS, Raids Backport and The One Probe on dedicated servers.
 - Fixes errors when completing commands of CoFH Core, CodeChickenLib, Galacticraft, MalisisCore and Mystcraft with Tab.
 - Fixes the server freezing with Valkyrien Skies when the position of an entity is broken.
