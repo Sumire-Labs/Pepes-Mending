@@ -247,6 +247,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 ### Natural Pledge
 
 - Fixes the Arrow of Ascension, which couldn't be crafted.
+- Looks for sound sealing blocks only where some can be instead of checking 35,937 blocks for every sound, raising the FPS where many sounds play.
 
 ### Ocean API
 

@@ -177,6 +177,7 @@
     "modularui.RichTooltipMixin",
     "mystcraft.PageBuilderMixin",
     "mystcraft.PageSpriteMixin",
+    "naturalpledge.SoundSealEventHandlerMixin",
     "oceanapi.OceanAPIConfigMixin",
     "oceanicexpanse.ParticleBaseMixin",
     "riftlib.AnimatedBlockRegistryMixin",

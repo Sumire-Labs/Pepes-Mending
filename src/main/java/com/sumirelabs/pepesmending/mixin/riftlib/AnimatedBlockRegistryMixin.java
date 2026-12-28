@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import com.sumirelabs.pepesmending.riftlib.AnimatedBlocks;
+import com.sumirelabs.pepesmending.minecraft.SectionBlocks;
 
 import anightdazingzoroark.riftlib.block.AnimatedBlockRegistry;
 import net.minecraft.world.chunk.storage.ExtendedBlockStorage;
@@ -25,7 +25,8 @@ public abstract class AnimatedBlockRegistryMixin {
             target = "Lnet/minecraft/world/chunk/storage/ExtendedBlockStorage;isEmpty()Z",
             remap = true))
     private boolean pepesmending$skipWithoutAnimatedBlocks(ExtendedBlockStorage section, Operation<Boolean> isEmpty) {
-        return isEmpty.call(section) || !AnimatedBlocks.mayBeIn(section, (AnimatedBlockRegistry) (Object) this);
+        AnimatedBlockRegistry registry = (AnimatedBlockRegistry) (Object) this;
+        return isEmpty.call(section) || !SectionBlocks.mayContain(section, registry::isRegistered);
     }
 
 }
