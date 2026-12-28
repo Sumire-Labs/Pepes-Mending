@@ -333,6 +333,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 ### Techguns
 
 - Fixes a client crash when a chunk with a Turret, Dungeon Scanner, Dungeon Generator, or Upgrade Bench is sent again.
+- Fixes water and other fluids being gray in the tanks of the Chemical Laboratory, Reaction Chamber, Ore Drill and Metal Press.
 - Fixes the missing reload sound of the Nether Blaster and two swinging sounds of the Shishkebap.
 
 ### Thaumic Augmentation

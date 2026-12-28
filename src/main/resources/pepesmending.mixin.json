@@ -178,6 +178,7 @@
     "squirreltweaks.WorldStateMixin",
     "stellarcore.ClasspathAssetIndexMixin",
     "stellarcore.DefaultResourcePackMixin",
+    "techguns.TankScreenMixin",
     "valkyrienskies.ShipParticleSpawnerInvoker",
     "vintagefix.DefaultPackAdapterMixin",
     "vintagefix.SimpleTextureMixin"
