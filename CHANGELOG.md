@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.1.8] - 2026-12-28
+
+### Bug Fixes
+
+- **mekanism**: Let machines take items while they work ([`b49f5e0`](https://github.com/Sumire-Labs/Pepes-Mending/commit/b49f5e0f86d87e8d1dd8b021d2f228cba493d4a2))
+- **techguns**: Draw fluids in machine screens in their color ([`7357fd9`](https://github.com/Sumire-Labs/Pepes-Mending/commit/7357fd9f957b72a962732634ed4b78c1ec0a7ccf))
+- **ae2stuff**: Give the Advanced Inscriber a front and keep its neighbors visible ([`005d624`](https://github.com/Sumire-Labs/Pepes-Mending/commit/005d62473b74086f04b93a04fa52d0e820ba68f1))
+- **minecraft**: Keep flat parts of machines from flickering ([`d81657d`](https://github.com/Sumire-Labs/Pepes-Mending/commit/d81657ddff2e59e52a0bda085aaf44442dc3ef45))
+- **slashblade**: Take lost blades out of the player's hand ([`ae81c3f`](https://github.com/Sumire-Labs/Pepes-Mending/commit/ae81c3f3e4135cabd8fff16ff98d12943e1cdffa))
+- **mekanism**: Keep items together in factories with sorting off ([`747624c`](https://github.com/Sumire-Labs/Pepes-Mending/commit/747624c011e9e9c4edb1273e0df531c7238df4b5))
+
+### Performance
+
+- **cleanroom**: Call event listeners directly ([`c2cfc27`](https://github.com/Sumire-Labs/Pepes-Mending/commit/c2cfc27f8b309ddae7550d911d3138f079842846))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.7...0.1.8
+
+
 ## [0.1.7] - 2026-12-27
 
 ### Bug Fixes
