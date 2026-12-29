@@ -69,6 +69,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 ### Botania
 
 - Fixes the sashes and some rings, pendants and amulets, which couldn't be put on with a right-click on dedicated servers.
+- Fixes pylons, items, water and stained glass that disappeared when seen through the portal to Alfheim.
 
 ### Botanic Additions
 

@@ -130,6 +130,8 @@
     "arsmagica2.AMIngameGUIMixin",
     "arsmagica2.TableMixin",
     "astralsorcery.AssetLibraryMixin",
+    "botania.RenderTileAlfPortalMixin",
+    "botania.TileAlfPortalMixin",
     "buildcraft.ClientProxyMixin",
     "buildcraft.FluidHeatCategoryMixin",
     "buildcraft.GuideManagerMixin",
