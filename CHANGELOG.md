@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.9] - 2027-01-01
+
+### Bug Fixes
+
+- **botania**: Show everything behind the portal to Alfheim ([`e0c3e2a`](https://github.com/Sumire-Labs/Pepes-Mending/commit/e0c3e2a0d6c37ab9ce0eac3a4bf2138eac2b97d1))
+- **cleanroom**: Find mod classes that were looked up too early ([`05142a6`](https://github.com/Sumire-Labs/Pepes-Mending/commit/05142a639287a6f66c13e344f75ae7a0de1c53f1))
+
+### Performance
+
+- **naturalpledge**: Look for sound sealing blocks only where some can be ([`d698239`](https://github.com/Sumire-Labs/Pepes-Mending/commit/d6982393cb670a0a11439276a0bb651c941cf7e5))
+- **valkyrienskies**: Ask about hidden water only while it is hidden ([`2c85894`](https://github.com/Sumire-Labs/Pepes-Mending/commit/2c858941e34aadc3d32e04ab37db6d3a9864e33f))
+
+**Full Changelog**: https://github.com/Sumire-Labs/Pepes-Mending/compare/0.1.8...0.1.9
+
+
 ## [0.1.8] - 2026-12-28
 
 ### Bug Fixes
