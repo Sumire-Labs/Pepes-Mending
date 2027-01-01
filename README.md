@@ -95,6 +95,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 - Keeps Galacticraft, Fluidlogged API and OpenComputers from needlessly reading thousands of classes at startup, making every launch faster.
 - Keeps Java from copying the list of all files in signed mods for each of their classes, making every launch faster.
 - Speeds up telling mods about everything that happens in the game, making servers with many mods and mobs faster.
+- Fixes a crash at startup when something looks for a mod's class too early, like RFTools with CrankShaft installed.
 
 ### CloudWorks
 

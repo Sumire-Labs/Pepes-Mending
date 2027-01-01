@@ -40,8 +40,14 @@ public final class ClassLoading {
         } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
             LOGGER.warn("Can't shorten the manifests of signed mods, so starting takes a little longer", e);
         }
+        Runnable forgetMissing = () -> {};
         try {
-            ClassPathLookup.install(loader);
+            forgetMissing = MissingClasses.forgetter(foundation, loader);
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            LOGGER.warn("Can't look again for classes that were missing before the mods were added", e);
+        }
+        try {
+            ClassPathLookup.install(loader, forgetMissing);
         } catch (ReflectiveOperationException | RuntimeException | LinkageError e) {
             LOGGER.warn("Can't speed up finding classes, so starting takes a little longer", e);
         }

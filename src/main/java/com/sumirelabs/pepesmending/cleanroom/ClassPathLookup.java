@@ -55,12 +55,14 @@ public final class ClassPathLookup {
 
     private final AtomicInteger changes = new AtomicInteger();
     private volatile int indexedChanges = -1;
+    private final Runnable afterChange;
     /** Java searches on its own again. */
     private volatile boolean off;
 
-    private ClassPathLookup(Object classPath) throws ReflectiveOperationException {
+    private ClassPathLookup(Object classPath, Runnable afterChange) throws ReflectiveOperationException {
         Class<?> type = classPath.getClass();
         this.classPath = classPath;
+        this.afterChange = afterChange;
         findInClassPath = type.getMethod("findResource", String.class);
         findInClassPath.setAccessible(true);
         getFromClassPath = type.getMethod("getResource", String.class);
@@ -74,7 +76,7 @@ public final class ClassPathLookup {
     }
 
     /** Also covers Java's own class loader, which Cleanroom asks for each mod class first. */
-    static void install(URLClassLoader loader) throws ReflectiveOperationException {
+    static void install(URLClassLoader loader, Runnable afterChange) throws ReflectiveOperationException {
         Field field = URLClassLoader.class.getDeclaredField("ucp");
         field.setAccessible(true);
         Field parentField = Class.forName("jdk.internal.loader.BuiltinClassLoader").getDeclaredField("ucp");
@@ -82,13 +84,14 @@ public final class ClassPathLookup {
 
         Class<?> subclass = (Class<?>) loader.getClass().getMethod("defineClass", String.class, byte[].class)
             .invoke(loader, SUBCLASS, subclass(field.get(loader).getClass()));
-        install(field, loader, subclass);
-        install(parentField, loader.getParent(), subclass);
+        install(field, loader, subclass, afterChange);
+        install(parentField, loader.getParent(), subclass, () -> {});
     }
 
-    private static void install(Field field, ClassLoader loader, Class<?> subclass) throws ReflectiveOperationException {
+    private static void install(Field field, ClassLoader loader, Class<?> subclass, Runnable afterChange)
+        throws ReflectiveOperationException {
         Object classPath = field.get(loader);
-        ClassPathLookup lookup = new ClassPathLookup(classPath);
+        ClassPathLookup lookup = new ClassPathLookup(classPath, afterChange);
 
         // Also loads all classes the lookup needs, because it can't find classes for itself.
         lookup.compare("com/sumirelabs/pepesmending/cleanroom/ClassPathLookup.class");
@@ -144,6 +147,7 @@ public final class ClassPathLookup {
     /** Called by the subclass after something was added to the class path. */
     public void changed() {
         changes.incrementAndGet();
+        afterChange.run();
     }
 
     /** Called by the subclass once the class path is closed. */
