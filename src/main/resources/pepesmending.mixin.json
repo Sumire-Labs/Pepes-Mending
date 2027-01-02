@@ -193,6 +193,7 @@
     "techguns.TankScreenMixin",
     "valkyrienskies.ShipParticleSpawnerInvoker",
     "vintagefix.DefaultPackAdapterMixin",
+    "vintagefix.ResourcePackHelperMixin",
     "vintagefix.SimpleTextureMixin"
   ],
   "server": [

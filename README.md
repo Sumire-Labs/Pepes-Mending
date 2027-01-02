@@ -373,6 +373,7 @@ A mod full of silly patches for Minecraft 1.12.2, by Pepe. Developed mainly for 
 
 - Speeds up listing the assets of Minecraft and the mods, making every launch faster.
 - Fixes textures staying in memory after they were sent to the graphics card.
+- Fixes missing textures on Prompt's cogwheels and cardboard sword.
 
 ### Wandering Traders Backport
 
